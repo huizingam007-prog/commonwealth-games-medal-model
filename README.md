@@ -2,11 +2,13 @@
 
 **An autoregressive panel model of medal share by entity across editions 1930–2022, restricted to the ten Glasgow 2026 sports.**
 
+🏆 **Winner of the Methodology Prize** in the Royal Statistical Society's Quantitative Sport Analysis Competition (2026).
+
 ---
 
 ## What this project is
 
-This is my entry to the **Royal Statistical Society (RSS) prediction competition** for the **Glasgow 2026 Commonwealth Games**. The task: predict the final medal-table ranking of every one of the 74 Commonwealth Games Associations (CGAs, called *entities* below) that will compete in Glasgow.
+This is my entry to the **Royal Statistical Society (RSS) prediction competition** for the **Glasgow 2026 Commonwealth Games**. The task: predict the final medal-table ranking of every one of the 74 Commonwealth Games Associations (CGAs, called *entities* below) that will compete in Glasgow. The entry won the competition's **Methodology Prize**.
 
 Glasgow 2026 is a slimmed-down Games with only ten sports, so I built everything around those ten:
 
