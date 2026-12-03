@@ -1,0 +1,1365 @@
+country,year,medals,edition_total,share,invalid_reason,valid,boycott_attendee
+Australia,1930,7,138,0.0507246376811594,,True,False
+Australia,1934,12,183,0.0655737704918032,,True,False
+Australia,1938,56,177,0.3163841807909605,,True,False
+Australia,1950,61,198,0.308080808080808,,True,False
+Australia,1954,36,208,0.173076923076923,,True,False
+Australia,1958,53,226,0.2345132743362832,,True,False
+Australia,1962,91,254,0.358267716535433,,True,False
+Australia,1966,64,259,0.2471042471042471,,True,False
+Australia,1970,74,290,0.2551724137931034,,True,False
+Australia,1974,69,296,0.2331081081081081,,True,False
+Australia,1978,75,313,0.2396166134185303,,True,False
+Australia,1982,80,305,0.2622950819672131,,True,False
+Australia,1986,83,377,0.2201591511936339,,True,True
+Australia,1990,136,498,0.2730923694779116,,True,False
+Australia,1994,112,412,0.2718446601941747,,True,False
+Australia,1998,140,451,0.3104212860310421,,True,False
+Australia,2002,144,623,0.2311396468699839,,True,False
+Australia,2006,151,478,0.3158995815899582,,True,False
+Australia,2010,117,488,0.2397540983606557,,True,False
+Australia,2014,103,559,0.184257602862254,,True,False
+Australia,2018,152,558,0.2724014336917563,,True,False
+Australia,2022,139,635,0.2188976377952756,,True,False
+Bahamas,1930,,138,,non-participation,False,False
+Bahamas,1934,,183,,non-participation,False,False
+Bahamas,1938,,177,,non-participation,False,False
+Bahamas,1950,,198,,non-participation,False,False
+Bahamas,1954,0,208,0.0,,True,False
+Bahamas,1958,2,226,0.0088495575221238,,True,False
+Bahamas,1962,1,254,0.0039370078740157,,True,False
+Bahamas,1966,1,259,0.0038610038610038,,True,False
+Bahamas,1970,0,290,0.0,,True,False
+Bahamas,1974,,296,,non-participation,False,False
+Bahamas,1978,1,313,0.0031948881789137,,True,False
+Bahamas,1982,6,305,0.0196721311475409,,True,False
+Bahamas,1986,,377,,boycott-absence,False,False
+Bahamas,1990,2,498,0.0040160642570281,,True,False
+Bahamas,1994,0,412,0.0,,True,False
+Bahamas,1998,2,451,0.0044345898004434,,True,False
+Bahamas,2002,8,623,0.0128410914927768,,True,False
+Bahamas,2006,2,478,0.00418410041841,,True,False
+Bahamas,2010,5,488,0.0102459016393442,,True,False
+Bahamas,2014,3,559,0.0053667262969588,,True,False
+Bahamas,2018,4,558,0.007168458781362,,True,False
+Bahamas,2022,2,635,0.0031496062992125,,True,False
+Barbados,1930,,138,,non-participation,False,False
+Barbados,1934,,183,,non-participation,False,False
+Barbados,1938,,177,,non-participation,False,False
+Barbados,1950,,198,,non-participation,False,False
+Barbados,1954,1,208,0.0048076923076923,,True,False
+Barbados,1958,2,226,0.0088495575221238,,True,False
+Barbados,1962,1,254,0.0039370078740157,,True,False
+Barbados,1966,1,259,0.0038610038610038,,True,False
+Barbados,1970,1,290,0.0034482758620689,,True,False
+Barbados,1974,0,296,0.0,,True,False
+Barbados,1978,0,313,0.0,,True,False
+Barbados,1982,0,305,0.0,,True,False
+Barbados,1986,,377,,boycott-absence,False,False
+Barbados,1990,0,498,0.0,,True,False
+Barbados,1994,0,412,0.0,,True,False
+Barbados,1998,3,451,0.0066518847006651,,True,False
+Barbados,2002,1,623,0.0016051364365971,,True,False
+Barbados,2006,1,478,0.002092050209205,,True,False
+Barbados,2010,0,488,0.0,,True,False
+Barbados,2014,1,559,0.0017889087656529,,True,False
+Barbados,2018,0,558,0.0,,True,False
+Barbados,2022,3,635,0.0047244094488188,,True,False
+Bermuda,1930,0,138,0.0,,True,False
+Bermuda,1934,0,183,0.0,,True,False
+Bermuda,1938,0,177,0.0,,True,False
+Bermuda,1950,,198,,non-participation,False,False
+Bermuda,1954,0,208,0.0,,True,False
+Bermuda,1958,,226,,non-participation,False,False
+Bermuda,1962,,254,,non-participation,False,False
+Bermuda,1966,1,259,0.0038610038610038,,True,False
+Bermuda,1970,0,290,0.0,,True,False
+Bermuda,1974,0,296,0.0,,True,False
+Bermuda,1978,0,313,0.0,,True,False
+Bermuda,1982,1,305,0.0032786885245901,,True,False
+Bermuda,1986,0,377,0.0,,True,True
+Bermuda,1990,1,498,0.002008032128514,,True,False
+Bermuda,1994,1,412,0.0024271844660194,,True,False
+Bermuda,1998,0,451,0.0,,True,False
+Bermuda,2002,0,623,0.0,,True,False
+Bermuda,2006,0,478,0.0,,True,False
+Bermuda,2010,0,488,0.0,,True,False
+Bermuda,2014,0,559,0.0,,True,False
+Bermuda,2018,0,558,0.0,,True,False
+Bermuda,2022,1,635,0.0015748031496062,,True,False
+Botswana,1930,,138,,non-participation,False,False
+Botswana,1934,,183,,non-participation,False,False
+Botswana,1938,,177,,non-participation,False,False
+Botswana,1950,,198,,non-participation,False,False
+Botswana,1954,,208,,non-participation,False,False
+Botswana,1958,,226,,non-participation,False,False
+Botswana,1962,,254,,non-participation,False,False
+Botswana,1966,,259,,non-participation,False,False
+Botswana,1970,,290,,non-participation,False,False
+Botswana,1974,0,296,0.0,,True,False
+Botswana,1978,,313,,non-participation,False,False
+Botswana,1982,0,305,0.0,,True,False
+Botswana,1986,1,377,0.0026525198938992,,True,True
+Botswana,1990,0,498,0.0,,True,False
+Botswana,1994,1,412,0.0024271844660194,,True,False
+Botswana,1998,0,451,0.0,,True,False
+Botswana,2002,3,623,0.0048154093097913,,True,False
+Botswana,2006,2,478,0.00418410041841,,True,False
+Botswana,2010,4,488,0.0081967213114754,,True,False
+Botswana,2014,1,559,0.0017889087656529,,True,False
+Botswana,2018,5,558,0.0089605734767025,,True,False
+Botswana,2022,2,635,0.0031496062992125,,True,False
+British Virgin Islands,1930,,138,,non-participation,False,False
+British Virgin Islands,1934,,183,,non-participation,False,False
+British Virgin Islands,1938,,177,,non-participation,False,False
+British Virgin Islands,1950,,198,,non-participation,False,False
+British Virgin Islands,1954,,208,,non-participation,False,False
+British Virgin Islands,1958,,226,,non-participation,False,False
+British Virgin Islands,1962,,254,,non-participation,False,False
+British Virgin Islands,1966,,259,,non-participation,False,False
+British Virgin Islands,1970,,290,,non-participation,False,False
+British Virgin Islands,1974,,296,,non-participation,False,False
+British Virgin Islands,1978,,313,,non-participation,False,False
+British Virgin Islands,1982,,305,,non-participation,False,False
+British Virgin Islands,1986,,377,,boycott-absence,False,False
+British Virgin Islands,1990,0,498,0.0,,True,False
+British Virgin Islands,1994,0,412,0.0,,True,False
+British Virgin Islands,1998,0,451,0.0,,True,False
+British Virgin Islands,2002,0,623,0.0,,True,False
+British Virgin Islands,2006,0,478,0.0,,True,False
+British Virgin Islands,2010,0,488,0.0,,True,False
+British Virgin Islands,2014,0,559,0.0,,True,False
+British Virgin Islands,2018,1,558,0.0017921146953405,,True,False
+British Virgin Islands,2022,1,635,0.0015748031496062,,True,False
+Cameroon,1930,,138,,non-participation,False,False
+Cameroon,1934,,183,,non-participation,False,False
+Cameroon,1938,,177,,non-participation,False,False
+Cameroon,1950,,198,,non-participation,False,False
+Cameroon,1954,,208,,non-participation,False,False
+Cameroon,1958,,226,,non-participation,False,False
+Cameroon,1962,,254,,non-participation,False,False
+Cameroon,1966,,259,,non-participation,False,False
+Cameroon,1970,,290,,non-participation,False,False
+Cameroon,1974,,296,,non-participation,False,False
+Cameroon,1978,,313,,non-participation,False,False
+Cameroon,1982,,305,,non-participation,False,False
+Cameroon,1986,,377,,boycott-absence,False,False
+Cameroon,1990,,498,,non-participation,False,False
+Cameroon,1994,,412,,non-participation,False,False
+Cameroon,1998,6,451,0.0133037694013303,,True,False
+Cameroon,2002,12,623,0.0192616372391653,,True,False
+Cameroon,2006,3,478,0.006276150627615,,True,False
+Cameroon,2010,4,488,0.0081967213114754,,True,False
+Cameroon,2014,3,559,0.0053667262969588,,True,False
+Cameroon,2018,3,558,0.0053763440860215,,True,False
+Cameroon,2022,2,635,0.0031496062992125,,True,False
+Canada,1930,43,138,0.3115942028985507,,True,False
+Canada,1934,44,183,0.2404371584699453,,True,False
+Canada,1938,39,177,0.2203389830508474,,True,False
+Canada,1950,21,198,0.106060606060606,,True,False
+Canada,1954,32,208,0.1538461538461538,,True,False
+Canada,1958,21,226,0.0929203539823008,,True,False
+Canada,1962,21,254,0.0826771653543307,,True,False
+Canada,1966,44,259,0.1698841698841698,,True,False
+Canada,1970,45,290,0.1551724137931034,,True,False
+Canada,1974,42,296,0.1418918918918918,,True,False
+Canada,1978,80,313,0.255591054313099,,True,False
+Canada,1982,54,305,0.1770491803278688,,True,False
+Canada,1986,81,377,0.2148541114058355,,True,True
+Canada,1990,75,498,0.1506024096385542,,True,False
+Canada,1994,55,412,0.1334951456310679,,True,False
+Canada,1998,57,451,0.1263858093126385,,True,False
+Canada,2002,78,623,0.1252006420545746,,True,False
+Canada,2006,53,478,0.1108786610878661,,True,False
+Canada,2010,43,488,0.0881147540983606,,True,False
+Canada,2014,49,559,0.0876565295169946,,True,False
+Canada,2018,58,558,0.1039426523297491,,True,False
+Canada,2022,64,635,0.1007874015748031,,True,False
+Cayman Islands,1930,,138,,non-participation,False,False
+Cayman Islands,1934,,183,,non-participation,False,False
+Cayman Islands,1938,,177,,non-participation,False,False
+Cayman Islands,1950,,198,,non-participation,False,False
+Cayman Islands,1954,,208,,non-participation,False,False
+Cayman Islands,1958,,226,,non-participation,False,False
+Cayman Islands,1962,,254,,non-participation,False,False
+Cayman Islands,1966,,259,,non-participation,False,False
+Cayman Islands,1970,,290,,non-participation,False,False
+Cayman Islands,1974,,296,,non-participation,False,False
+Cayman Islands,1978,0,313,0.0,,True,False
+Cayman Islands,1982,0,305,0.0,,True,False
+Cayman Islands,1986,0,377,0.0,,True,True
+Cayman Islands,1990,0,498,0.0,,True,False
+Cayman Islands,1994,0,412,0.0,,True,False
+Cayman Islands,1998,0,451,0.0,,True,False
+Cayman Islands,2002,1,623,0.0016051364365971,,True,False
+Cayman Islands,2006,0,478,0.0,,True,False
+Cayman Islands,2010,1,488,0.0020491803278688,,True,False
+Cayman Islands,2014,0,559,0.0,,True,False
+Cayman Islands,2018,0,558,0.0,,True,False
+Cayman Islands,2022,0,635,0.0,,True,False
+Cook Islands,1930,,138,,non-participation,False,False
+Cook Islands,1934,,183,,non-participation,False,False
+Cook Islands,1938,,177,,non-participation,False,False
+Cook Islands,1950,,198,,non-participation,False,False
+Cook Islands,1954,,208,,non-participation,False,False
+Cook Islands,1958,,226,,non-participation,False,False
+Cook Islands,1962,,254,,non-participation,False,False
+Cook Islands,1966,,259,,non-participation,False,False
+Cook Islands,1970,,290,,non-participation,False,False
+Cook Islands,1974,0,296,0.0,,True,False
+Cook Islands,1978,0,313,0.0,,True,False
+Cook Islands,1982,,305,,non-participation,False,False
+Cook Islands,1986,0,377,0.0,,True,True
+Cook Islands,1990,0,498,0.0,,True,False
+Cook Islands,1994,0,412,0.0,,True,False
+Cook Islands,1998,0,451,0.0,,True,False
+Cook Islands,2002,0,623,0.0,,True,False
+Cook Islands,2006,0,478,0.0,,True,False
+Cook Islands,2010,0,488,0.0,,True,False
+Cook Islands,2014,0,559,0.0,,True,False
+Cook Islands,2018,1,558,0.0017921146953405,,True,False
+Cook Islands,2022,0,635,0.0,,True,False
+Cyprus,1930,,138,,non-participation,False,False
+Cyprus,1934,,183,,non-participation,False,False
+Cyprus,1938,,177,,non-participation,False,False
+Cyprus,1950,,198,,non-participation,False,False
+Cyprus,1954,,208,,non-participation,False,False
+Cyprus,1958,,226,,non-participation,False,False
+Cyprus,1962,,254,,non-participation,False,False
+Cyprus,1966,,259,,non-participation,False,False
+Cyprus,1970,,290,,non-participation,False,False
+Cyprus,1974,,296,,non-participation,False,False
+Cyprus,1978,0,313,0.0,,True,False
+Cyprus,1982,0,305,0.0,,True,False
+Cyprus,1986,,377,,boycott-absence,False,False
+Cyprus,1990,1,498,0.002008032128514,,True,False
+Cyprus,1994,0,412,0.0,,True,False
+Cyprus,1998,2,451,0.0044345898004434,,True,False
+Cyprus,2002,1,623,0.0016051364365971,,True,False
+Cyprus,2006,2,478,0.00418410041841,,True,False
+Cyprus,2010,3,488,0.0061475409836065,,True,False
+Cyprus,2014,4,559,0.0071556350626118,,True,False
+Cyprus,2018,4,558,0.007168458781362,,True,False
+Cyprus,2022,8,635,0.0125984251968503,,True,False
+Dominica,1930,,138,,non-participation,False,False
+Dominica,1934,,183,,non-participation,False,False
+Dominica,1938,,177,,non-participation,False,False
+Dominica,1950,,198,,non-participation,False,False
+Dominica,1954,,208,,non-participation,False,False
+Dominica,1958,0,226,0.0,,True,False
+Dominica,1962,0,254,0.0,,True,False
+Dominica,1966,,259,,non-participation,False,False
+Dominica,1970,0,290,0.0,,True,False
+Dominica,1974,,296,,non-participation,False,False
+Dominica,1978,,313,,non-participation,False,False
+Dominica,1982,,305,,non-participation,False,False
+Dominica,1986,,377,,boycott-absence,False,False
+Dominica,1990,,498,,non-participation,False,False
+Dominica,1994,0,412,0.0,,True,False
+Dominica,1998,0,451,0.0,,True,False
+Dominica,2002,0,623,0.0,,True,False
+Dominica,2006,0,478,0.0,,True,False
+Dominica,2010,0,488,0.0,,True,False
+Dominica,2014,0,559,0.0,,True,False
+Dominica,2018,2,558,0.003584229390681,,True,False
+Dominica,2022,1,635,0.0015748031496062,,True,False
+England,1930,50,138,0.3623188405797101,,True,False
+England,1934,67,183,0.366120218579235,,True,False
+England,1938,34,177,0.192090395480226,,True,False
+England,1950,34,198,0.1717171717171717,,True,False
+England,1954,47,208,0.2259615384615384,,True,False
+England,1958,58,226,0.2566371681415929,,True,False
+England,1962,59,254,0.2322834645669291,,True,False
+England,1966,57,259,0.22007722007722,,True,False
+England,1970,56,290,0.193103448275862,,True,False
+England,1974,60,296,0.2027027027027027,,True,False
+England,1978,69,313,0.2204472843450479,,True,False
+England,1982,73,305,0.2393442622950819,,True,False
+England,1986,116,377,0.3076923076923077,,True,True
+England,1990,95,498,0.1907630522088353,,True,False
+England,1994,80,412,0.1941747572815534,,True,False
+England,1998,95,451,0.2106430155210643,,True,False
+England,2002,118,623,0.189406099518459,,True,False
+England,2006,68,478,0.1422594142259414,,True,False
+England,2010,87,488,0.1782786885245901,,True,False
+England,2014,111,559,0.1985688729874776,,True,False
+England,2018,83,558,0.1487455197132616,,True,False
+England,2022,126,635,0.1984251968503937,,True,False
+Eswatini,1930,,138,,non-participation,False,False
+Eswatini,1934,,183,,non-participation,False,False
+Eswatini,1938,,177,,non-participation,False,False
+Eswatini,1950,,198,,non-participation,False,False
+Eswatini,1954,,208,,non-participation,False,False
+Eswatini,1958,,226,,non-participation,False,False
+Eswatini,1962,,254,,non-participation,False,False
+Eswatini,1966,,259,,non-participation,False,False
+Eswatini,1970,0,290,0.0,,True,False
+Eswatini,1974,1,296,0.0033783783783783,,True,False
+Eswatini,1978,0,313,0.0,,True,False
+Eswatini,1982,1,305,0.0032786885245901,,True,False
+Eswatini,1986,1,377,0.0026525198938992,,True,True
+Eswatini,1990,0,498,0.0,,True,False
+Eswatini,1994,0,412,0.0,,True,False
+Eswatini,1998,0,451,0.0,,True,False
+Eswatini,2002,0,623,0.0,,True,False
+Eswatini,2006,1,478,0.002092050209205,,True,False
+Eswatini,2010,0,488,0.0,,True,False
+Eswatini,2014,0,559,0.0,,True,False
+Eswatini,2018,0,558,0.0,,True,False
+Eswatini,2022,0,635,0.0,,True,False
+Fiji,1930,,138,,non-participation,False,False
+Fiji,1934,,183,,non-participation,False,False
+Fiji,1938,0,177,0.0,,True,False
+Fiji,1950,5,198,0.0252525252525252,,True,False
+Fiji,1954,0,208,0.0,,True,False
+Fiji,1958,0,226,0.0,,True,False
+Fiji,1962,2,254,0.0078740157480314,,True,False
+Fiji,1966,0,259,0.0,,True,False
+Fiji,1970,1,290,0.0034482758620689,,True,False
+Fiji,1974,0,296,0.0,,True,False
+Fiji,1978,0,313,0.0,,True,False
+Fiji,1982,1,305,0.0032786885245901,,True,False
+Fiji,1986,0,377,0.0,,True,True
+Fiji,1990,,498,,non-participation,False,False
+Fiji,1994,,412,,non-participation,False,False
+Fiji,1998,0,451,0.0,,True,False
+Fiji,2002,2,623,0.0032102728731942,,True,False
+Fiji,2006,0,478,0.0,,True,False
+Fiji,2010,0,488,0.0,,True,False
+Fiji,2014,1,559,0.0017889087656529,,True,False
+Fiji,2018,3,558,0.0053763440860215,,True,False
+Fiji,2022,2,635,0.0031496062992125,,True,False
+Gambia,1930,,138,,non-participation,False,False
+Gambia,1934,,183,,non-participation,False,False
+Gambia,1938,,177,,non-participation,False,False
+Gambia,1950,,198,,non-participation,False,False
+Gambia,1954,,208,,non-participation,False,False
+Gambia,1958,,226,,non-participation,False,False
+Gambia,1962,,254,,non-participation,False,False
+Gambia,1966,,259,,non-participation,False,False
+Gambia,1970,1,290,0.0034482758620689,,True,False
+Gambia,1974,0,296,0.0,,True,False
+Gambia,1978,0,313,0.0,,True,False
+Gambia,1982,0,305,0.0,,True,False
+Gambia,1986,,377,,boycott-absence,False,False
+Gambia,1990,0,498,0.0,,True,False
+Gambia,1994,0,412,0.0,,True,False
+Gambia,1998,0,451,0.0,,True,False
+Gambia,2002,0,623,0.0,,True,False
+Gambia,2006,0,478,0.0,,True,False
+Gambia,2010,0,488,0.0,,True,False
+Gambia,2014,0,559,0.0,,True,False
+Gambia,2018,0,558,0.0,,True,False
+Gambia,2022,1,635,0.0015748031496062,,True,False
+Ghana,1930,,138,,non-participation,False,False
+Ghana,1934,,183,,non-participation,False,False
+Ghana,1938,,177,,non-participation,False,False
+Ghana,1950,,198,,non-participation,False,False
+Ghana,1954,0,208,0.0,,True,False
+Ghana,1958,1,226,0.0044247787610619,,True,False
+Ghana,1962,9,254,0.0354330708661417,,True,False
+Ghana,1966,9,259,0.0347490347490347,,True,False
+Ghana,1970,7,290,0.0241379310344827,,True,False
+Ghana,1974,9,296,0.0304054054054054,,True,False
+Ghana,1978,3,313,0.0095846645367412,,True,False
+Ghana,1982,0,305,0.0,,True,False
+Ghana,1986,,377,,boycott-absence,False,False
+Ghana,1990,2,498,0.0040160642570281,,True,False
+Ghana,1994,1,412,0.0024271844660194,,True,False
+Ghana,1998,5,451,0.0110864745011086,,True,False
+Ghana,2002,1,623,0.0016051364365971,,True,False
+Ghana,2006,3,478,0.006276150627615,,True,False
+Ghana,2010,4,488,0.0081967213114754,,True,False
+Ghana,2014,2,559,0.0035778175313059,,True,False
+Ghana,2018,1,558,0.0017921146953405,,True,False
+Ghana,2022,5,635,0.0078740157480314,,True,False
+Grenada,1930,,138,,non-participation,False,False
+Grenada,1934,,183,,non-participation,False,False
+Grenada,1938,,177,,non-participation,False,False
+Grenada,1950,,198,,non-participation,False,False
+Grenada,1954,,208,,non-participation,False,False
+Grenada,1958,,226,,non-participation,False,False
+Grenada,1962,,254,,non-participation,False,False
+Grenada,1966,,259,,non-participation,False,False
+Grenada,1970,0,290,0.0,,True,False
+Grenada,1974,0,296,0.0,,True,False
+Grenada,1978,0,313,0.0,,True,False
+Grenada,1982,0,305,0.0,,True,False
+Grenada,1986,,377,,boycott-absence,False,False
+Grenada,1990,,498,,non-participation,False,False
+Grenada,1994,,412,,non-participation,False,False
+Grenada,1998,0,451,0.0,,True,False
+Grenada,2002,0,623,0.0,,True,False
+Grenada,2006,1,478,0.002092050209205,,True,False
+Grenada,2010,0,488,0.0,,True,False
+Grenada,2014,2,559,0.0035778175313059,,True,False
+Grenada,2018,2,558,0.003584229390681,,True,False
+Grenada,2022,2,635,0.0031496062992125,,True,False
+Guernsey,1930,,138,,non-participation,False,False
+Guernsey,1934,,183,,non-participation,False,False
+Guernsey,1938,,177,,non-participation,False,False
+Guernsey,1950,,198,,non-participation,False,False
+Guernsey,1954,,208,,non-participation,False,False
+Guernsey,1958,,226,,non-participation,False,False
+Guernsey,1962,,254,,non-participation,False,False
+Guernsey,1966,,259,,non-participation,False,False
+Guernsey,1970,0,290,0.0,,True,False
+Guernsey,1974,0,296,0.0,,True,False
+Guernsey,1978,0,313,0.0,,True,False
+Guernsey,1982,0,305,0.0,,True,False
+Guernsey,1986,1,377,0.0026525198938992,,True,True
+Guernsey,1990,0,498,0.0,,True,False
+Guernsey,1994,0,412,0.0,,True,False
+Guernsey,1998,0,451,0.0,,True,False
+Guernsey,2002,0,623,0.0,,True,False
+Guernsey,2006,0,478,0.0,,True,False
+Guernsey,2010,0,488,0.0,,True,False
+Guernsey,2014,0,559,0.0,,True,False
+Guernsey,2018,0,558,0.0,,True,False
+Guernsey,2022,2,635,0.0031496062992125,,True,False
+Guyana,1930,1,138,0.0072463768115942,,True,False
+Guyana,1934,1,183,0.0054644808743169,,True,False
+Guyana,1938,1,177,0.0056497175141242,,True,False
+Guyana,1950,,198,,non-participation,False,False
+Guyana,1954,1,208,0.0048076923076923,,True,False
+Guyana,1958,1,226,0.0044247787610619,,True,False
+Guyana,1962,1,254,0.0039370078740157,,True,False
+Guyana,1966,1,259,0.0038610038610038,,True,False
+Guyana,1970,1,290,0.0034482758620689,,True,False
+Guyana,1974,,296,,non-participation,False,False
+Guyana,1978,3,313,0.0095846645367412,,True,False
+Guyana,1982,0,305,0.0,,True,False
+Guyana,1986,,377,,boycott-absence,False,False
+Guyana,1990,1,498,0.002008032128514,,True,False
+Guyana,1994,0,412,0.0,,True,False
+Guyana,1998,0,451,0.0,,True,False
+Guyana,2002,1,623,0.0016051364365971,,True,False
+Guyana,2006,0,478,0.0,,True,False
+Guyana,2010,1,488,0.0020491803278688,,True,False
+Guyana,2014,0,559,0.0,,True,False
+Guyana,2018,1,558,0.0017921146953405,,True,False
+Guyana,2022,0,635,0.0,,True,False
+Hong Kong,1930,,138,,non-participation,False,False
+Hong Kong,1934,0,183,0.0,,True,False
+Hong Kong,1938,,177,,non-participation,False,False
+Hong Kong,1950,,198,,non-participation,False,False
+Hong Kong,1954,1,208,0.0048076923076923,,True,False
+Hong Kong,1958,0,226,0.0,,True,False
+Hong Kong,1962,0,254,0.0,,True,False
+Hong Kong,1966,,259,,non-participation,False,False
+Hong Kong,1970,1,290,0.0034482758620689,,True,False
+Hong Kong,1974,0,296,0.0,,True,False
+Hong Kong,1978,2,313,0.0063897763578274,,True,False
+Hong Kong,1982,0,305,0.0,,True,False
+Hong Kong,1986,0,377,0.0,,True,True
+Hong Kong,1990,2,498,0.0040160642570281,,True,False
+Hong Kong,1994,3,412,0.0072815533980582,,True,False
+Hong Kong,1998,,451,,non-participation,False,False
+Hong Kong,2002,0,623,0.0,,True,False
+Hong Kong,2006,,478,,non-participation,False,False
+Hong Kong,2010,,488,,non-participation,False,False
+Hong Kong,2014,,559,,non-participation,False,False
+Hong Kong,2018,,558,,non-participation,False,False
+Hong Kong,2022,,635,,non-participation,False,False
+India,1930,,138,,non-participation,False,False
+India,1934,0,183,0.0,,True,False
+India,1938,0,177,0.0,,True,False
+India,1950,,198,,non-participation,False,False
+India,1954,0,208,0.0,,True,False
+India,1958,1,226,0.0044247787610619,,True,False
+India,1962,,254,,non-participation,False,False
+India,1966,2,259,0.0077220077220077,,True,False
+India,1970,3,290,0.0103448275862068,,True,False
+India,1974,5,296,0.0168918918918918,,True,False
+India,1978,4,313,0.0127795527156549,,True,False
+India,1982,4,305,0.0131147540983606,,True,False
+India,1986,,377,,boycott-absence,False,False
+India,1990,27,498,0.0542168674698795,,True,False
+India,1994,12,412,0.029126213592233,,True,False
+India,1998,14,451,0.0310421286031042,,True,False
+India,2002,34,623,0.0545746388443017,,True,False
+India,2006,17,478,0.0355648535564853,,True,False
+India,2010,30,488,0.0614754098360655,,True,False
+India,2014,27,559,0.0483005366726296,,True,False
+India,2018,21,558,0.0376344086021505,,True,False
+India,2022,30,635,0.0472440944881889,,True,False
+Ireland,1930,1,138,0.0072463768115942,,True,False
+Ireland,1934,0,183,0.0,,True,False
+Ireland,1938,,177,,non-participation,False,False
+Ireland,1950,,198,,non-participation,False,False
+Ireland,1954,,208,,non-participation,False,False
+Ireland,1958,,226,,non-participation,False,False
+Ireland,1962,,254,,non-participation,False,False
+Ireland,1966,,259,,non-participation,False,False
+Ireland,1970,,290,,non-participation,False,False
+Ireland,1974,,296,,non-participation,False,False
+Ireland,1978,,313,,non-participation,False,False
+Ireland,1982,,305,,non-participation,False,False
+Ireland,1986,,377,,boycott-absence,False,False
+Ireland,1990,,498,,non-participation,False,False
+Ireland,1994,,412,,non-participation,False,False
+Ireland,1998,,451,,non-participation,False,False
+Ireland,2002,,623,,non-participation,False,False
+Ireland,2006,,478,,non-participation,False,False
+Ireland,2010,,488,,non-participation,False,False
+Ireland,2014,,559,,non-participation,False,False
+Ireland,2018,,558,,non-participation,False,False
+Ireland,2022,,635,,non-participation,False,False
+Isle of Man,1930,,138,,non-participation,False,False
+Isle of Man,1934,,183,,non-participation,False,False
+Isle of Man,1938,,177,,non-participation,False,False
+Isle of Man,1950,,198,,non-participation,False,False
+Isle of Man,1954,,208,,non-participation,False,False
+Isle of Man,1958,0,226,0.0,,True,False
+Isle of Man,1962,0,254,0.0,,True,False
+Isle of Man,1966,0,259,0.0,,True,False
+Isle of Man,1970,1,290,0.0034482758620689,,True,False
+Isle of Man,1974,0,296,0.0,,True,False
+Isle of Man,1978,0,313,0.0,,True,False
+Isle of Man,1982,0,305,0.0,,True,False
+Isle of Man,1986,1,377,0.0026525198938992,,True,True
+Isle of Man,1990,1,498,0.002008032128514,,True,False
+Isle of Man,1994,0,412,0.0,,True,False
+Isle of Man,1998,0,451,0.0,,True,False
+Isle of Man,2002,0,623,0.0,,True,False
+Isle of Man,2006,1,478,0.002092050209205,,True,False
+Isle of Man,2010,1,488,0.0020491803278688,,True,False
+Isle of Man,2014,1,559,0.0017889087656529,,True,False
+Isle of Man,2018,0,558,0.0,,True,False
+Isle of Man,2022,0,635,0.0,,True,False
+Jamaica,1930,,138,,non-participation,False,False
+Jamaica,1934,2,183,0.0109289617486338,,True,False
+Jamaica,1938,,177,,non-participation,False,False
+Jamaica,1950,,198,,non-participation,False,False
+Jamaica,1954,1,208,0.0048076923076923,,True,False
+Jamaica,1958,7,226,0.0309734513274336,,True,False
+Jamaica,1962,5,254,0.0196850393700787,,True,False
+Jamaica,1966,11,259,0.0424710424710424,,True,False
+Jamaica,1970,7,290,0.0241379310344827,,True,False
+Jamaica,1974,3,296,0.0101351351351351,,True,False
+Jamaica,1978,7,313,0.0223642172523961,,True,False
+Jamaica,1982,4,305,0.0131147540983606,,True,False
+Jamaica,1986,,377,,boycott-absence,False,False
+Jamaica,1990,4,498,0.0080321285140562,,True,False
+Jamaica,1994,8,412,0.0194174757281553,,True,False
+Jamaica,1998,6,451,0.0133037694013303,,True,False
+Jamaica,2002,17,623,0.0272873194221508,,True,False
+Jamaica,2006,22,478,0.0460251046025104,,True,False
+Jamaica,2010,7,488,0.0143442622950819,,True,False
+Jamaica,2014,22,559,0.0393559928443649,,True,False
+Jamaica,2018,27,558,0.0483870967741935,,True,False
+Jamaica,2022,15,635,0.0236220472440944,,True,False
+Jersey,1930,,138,,non-participation,False,False
+Jersey,1934,,183,,non-participation,False,False
+Jersey,1938,,177,,non-participation,False,False
+Jersey,1950,,198,,non-participation,False,False
+Jersey,1954,,208,,non-participation,False,False
+Jersey,1958,0,226,0.0,,True,False
+Jersey,1962,1,254,0.0039370078740157,,True,False
+Jersey,1966,0,259,0.0,,True,False
+Jersey,1970,0,290,0.0,,True,False
+Jersey,1974,0,296,0.0,,True,False
+Jersey,1978,0,313,0.0,,True,False
+Jersey,1982,0,305,0.0,,True,False
+Jersey,1986,1,377,0.0026525198938992,,True,True
+Jersey,1990,0,498,0.0,,True,False
+Jersey,1994,0,412,0.0,,True,False
+Jersey,1998,0,451,0.0,,True,False
+Jersey,2002,0,623,0.0,,True,False
+Jersey,2006,0,478,0.0,,True,False
+Jersey,2010,0,488,0.0,,True,False
+Jersey,2014,0,559,0.0,,True,False
+Jersey,2018,0,558,0.0,,True,False
+Jersey,2022,0,635,0.0,,True,False
+Kenya,1930,,138,,non-participation,False,False
+Kenya,1934,,183,,non-participation,False,False
+Kenya,1938,,177,,non-participation,False,False
+Kenya,1950,,198,,non-participation,False,False
+Kenya,1954,0,208,0.0,,True,False
+Kenya,1958,2,226,0.0088495575221238,,True,False
+Kenya,1962,5,254,0.0196850393700787,,True,False
+Kenya,1966,8,259,0.0308880308880308,,True,False
+Kenya,1970,14,290,0.0482758620689655,,True,False
+Kenya,1974,18,296,0.0608108108108108,,True,False
+Kenya,1978,18,313,0.0575079872204472,,True,False
+Kenya,1982,10,305,0.0327868852459016,,True,False
+Kenya,1986,,377,,boycott-absence,False,False
+Kenya,1990,18,498,0.036144578313253,,True,False
+Kenya,1994,19,412,0.0461165048543689,,True,False
+Kenya,1998,16,451,0.0354767184035476,,True,False
+Kenya,2002,16,623,0.0256821829855537,,True,False
+Kenya,2006,18,478,0.0376569037656903,,True,False
+Kenya,2010,33,488,0.0676229508196721,,True,False
+Kenya,2014,25,559,0.0447227191413237,,True,False
+Kenya,2018,16,558,0.028673835125448,,True,False
+Kenya,2022,20,635,0.0314960629921259,,True,False
+Kiribati,1930,,138,,non-participation,False,False
+Kiribati,1934,,183,,non-participation,False,False
+Kiribati,1938,,177,,non-participation,False,False
+Kiribati,1950,,198,,non-participation,False,False
+Kiribati,1954,,208,,non-participation,False,False
+Kiribati,1958,,226,,non-participation,False,False
+Kiribati,1962,,254,,non-participation,False,False
+Kiribati,1966,,259,,non-participation,False,False
+Kiribati,1970,,290,,non-participation,False,False
+Kiribati,1974,,296,,non-participation,False,False
+Kiribati,1978,,313,,non-participation,False,False
+Kiribati,1982,,305,,non-participation,False,False
+Kiribati,1986,,377,,boycott-absence,False,False
+Kiribati,1990,,498,,non-participation,False,False
+Kiribati,1994,,412,,non-participation,False,False
+Kiribati,1998,0,451,0.0,,True,False
+Kiribati,2002,0,623,0.0,,True,False
+Kiribati,2006,0,478,0.0,,True,False
+Kiribati,2010,0,488,0.0,,True,False
+Kiribati,2014,1,559,0.0017889087656529,,True,False
+Kiribati,2018,0,558,0.0,,True,False
+Kiribati,2022,0,635,0.0,,True,False
+Lesotho,1930,,138,,non-participation,False,False
+Lesotho,1934,,183,,non-participation,False,False
+Lesotho,1938,,177,,non-participation,False,False
+Lesotho,1950,,198,,non-participation,False,False
+Lesotho,1954,,208,,non-participation,False,False
+Lesotho,1958,,226,,non-participation,False,False
+Lesotho,1962,,254,,non-participation,False,False
+Lesotho,1966,,259,,non-participation,False,False
+Lesotho,1970,,290,,non-participation,False,False
+Lesotho,1974,0,296,0.0,,True,False
+Lesotho,1978,0,313,0.0,,True,False
+Lesotho,1982,,305,,non-participation,False,False
+Lesotho,1986,0,377,0.0,,True,True
+Lesotho,1990,0,498,0.0,,True,False
+Lesotho,1994,0,412,0.0,,True,False
+Lesotho,1998,1,451,0.0022172949002217,,True,False
+Lesotho,2002,1,623,0.0016051364365971,,True,False
+Lesotho,2006,1,478,0.002092050209205,,True,False
+Lesotho,2010,0,488,0.0,,True,False
+Lesotho,2014,0,559,0.0,,True,False
+Lesotho,2018,0,558,0.0,,True,False
+Lesotho,2022,0,635,0.0,,True,False
+Malawi,1930,,138,,non-participation,False,False
+Malawi,1934,,183,,non-participation,False,False
+Malawi,1938,,177,,non-participation,False,False
+Malawi,1950,,198,,non-participation,False,False
+Malawi,1954,,208,,non-participation,False,False
+Malawi,1958,,226,,non-participation,False,False
+Malawi,1962,,254,,non-participation,False,False
+Malawi,1966,,259,,non-participation,False,False
+Malawi,1970,1,290,0.0034482758620689,,True,False
+Malawi,1974,0,296,0.0,,True,False
+Malawi,1978,0,313,0.0,,True,False
+Malawi,1982,0,305,0.0,,True,False
+Malawi,1986,2,377,0.0053050397877984,,True,True
+Malawi,1990,0,498,0.0,,True,False
+Malawi,1994,0,412,0.0,,True,False
+Malawi,1998,0,451,0.0,,True,False
+Malawi,2002,0,623,0.0,,True,False
+Malawi,2006,0,478,0.0,,True,False
+Malawi,2010,0,488,0.0,,True,False
+Malawi,2014,0,559,0.0,,True,False
+Malawi,2018,0,558,0.0,,True,False
+Malawi,2022,0,635,0.0,,True,False
+Malaysia,1930,,138,,non-participation,False,False
+Malaysia,1934,,183,,non-participation,False,False
+Malaysia,1938,,177,,non-participation,False,False
+Malaysia,1950,4,198,0.0202020202020202,,True,False
+Malaysia,1954,,208,,non-participation,False,False
+Malaysia,1958,2,226,0.0088495575221238,,True,False
+Malaysia,1962,0,254,0.0,,True,False
+Malaysia,1966,0,259,0.0,,True,False
+Malaysia,1970,0,290,0.0,,True,False
+Malaysia,1974,0,296,0.0,,True,False
+Malaysia,1978,0,313,0.0,,True,False
+Malaysia,1982,0,305,0.0,,True,False
+Malaysia,1986,,377,,boycott-absence,False,False
+Malaysia,1990,0,498,0.0,,True,False
+Malaysia,1994,1,412,0.0024271844660194,,True,False
+Malaysia,1998,11,451,0.024390243902439,,True,False
+Malaysia,2002,20,623,0.0321027287319422,,True,False
+Malaysia,2006,8,478,0.0167364016736401,,True,False
+Malaysia,2010,10,488,0.0204918032786885,,True,False
+Malaysia,2014,6,559,0.0107334525939177,,True,False
+Malaysia,2018,5,558,0.0089605734767025,,True,False
+Malaysia,2022,7,635,0.011023622047244,,True,False
+Malta,1930,,138,,non-participation,False,False
+Malta,1934,,183,,non-participation,False,False
+Malta,1938,,177,,non-participation,False,False
+Malta,1950,,198,,non-participation,False,False
+Malta,1954,,208,,non-participation,False,False
+Malta,1958,0,226,0.0,,True,False
+Malta,1962,0,254,0.0,,True,False
+Malta,1966,,259,,non-participation,False,False
+Malta,1970,0,290,0.0,,True,False
+Malta,1974,,296,,non-participation,False,False
+Malta,1978,,313,,non-participation,False,False
+Malta,1982,0,305,0.0,,True,False
+Malta,1986,0,377,0.0,,True,True
+Malta,1990,1,498,0.002008032128514,,True,False
+Malta,1994,0,412,0.0,,True,False
+Malta,1998,0,451,0.0,,True,False
+Malta,2002,0,623,0.0,,True,False
+Malta,2006,0,478,0.0,,True,False
+Malta,2010,0,488,0.0,,True,False
+Malta,2014,0,559,0.0,,True,False
+Malta,2018,1,558,0.0017921146953405,,True,False
+Malta,2022,1,635,0.0015748031496062,,True,False
+Mauritius,1930,,138,,non-participation,False,False
+Mauritius,1934,,183,,non-participation,False,False
+Mauritius,1938,,177,,non-participation,False,False
+Mauritius,1950,,198,,non-participation,False,False
+Mauritius,1954,,208,,non-participation,False,False
+Mauritius,1958,0,226,0.0,,True,False
+Mauritius,1962,0,254,0.0,,True,False
+Mauritius,1966,0,259,0.0,,True,False
+Mauritius,1970,0,290,0.0,,True,False
+Mauritius,1974,0,296,0.0,,True,False
+Mauritius,1978,0,313,0.0,,True,False
+Mauritius,1982,0,305,0.0,,True,False
+Mauritius,1986,,377,,boycott-absence,False,False
+Mauritius,1990,0,498,0.0,,True,False
+Mauritius,1994,0,412,0.0,,True,False
+Mauritius,1998,4,451,0.0088691796008869,,True,False
+Mauritius,2002,1,623,0.0016051364365971,,True,False
+Mauritius,2006,3,478,0.006276150627615,,True,False
+Mauritius,2010,2,488,0.0040983606557377,,True,False
+Mauritius,2014,2,559,0.0035778175313059,,True,False
+Mauritius,2018,1,558,0.0017921146953405,,True,False
+Mauritius,2022,5,635,0.0078740157480314,,True,False
+Mozambique,1930,,138,,non-participation,False,False
+Mozambique,1934,,183,,non-participation,False,False
+Mozambique,1938,,177,,non-participation,False,False
+Mozambique,1950,,198,,non-participation,False,False
+Mozambique,1954,,208,,non-participation,False,False
+Mozambique,1958,,226,,non-participation,False,False
+Mozambique,1962,,254,,non-participation,False,False
+Mozambique,1966,,259,,non-participation,False,False
+Mozambique,1970,,290,,non-participation,False,False
+Mozambique,1974,,296,,non-participation,False,False
+Mozambique,1978,,313,,non-participation,False,False
+Mozambique,1982,,305,,non-participation,False,False
+Mozambique,1986,,377,,boycott-absence,False,False
+Mozambique,1990,,498,,non-participation,False,False
+Mozambique,1994,,412,,non-participation,False,False
+Mozambique,1998,2,451,0.0044345898004434,,True,False
+Mozambique,2002,1,623,0.0016051364365971,,True,False
+Mozambique,2006,1,478,0.002092050209205,,True,False
+Mozambique,2010,0,488,0.0,,True,False
+Mozambique,2014,2,559,0.0035778175313059,,True,False
+Mozambique,2018,0,558,0.0,,True,False
+Mozambique,2022,3,635,0.0047244094488188,,True,False
+Namibia,1930,,138,,non-participation,False,False
+Namibia,1934,,183,,non-participation,False,False
+Namibia,1938,,177,,non-participation,False,False
+Namibia,1950,,198,,non-participation,False,False
+Namibia,1954,,208,,non-participation,False,False
+Namibia,1958,,226,,non-participation,False,False
+Namibia,1962,,254,,non-participation,False,False
+Namibia,1966,,259,,non-participation,False,False
+Namibia,1970,,290,,non-participation,False,False
+Namibia,1974,,296,,non-participation,False,False
+Namibia,1978,,313,,non-participation,False,False
+Namibia,1982,,305,,non-participation,False,False
+Namibia,1986,,377,,boycott-absence,False,False
+Namibia,1990,,498,,non-participation,False,False
+Namibia,1994,2,412,0.0048543689320388,,True,False
+Namibia,1998,3,451,0.0066518847006651,,True,False
+Namibia,2002,4,623,0.0064205457463884,,True,False
+Namibia,2006,1,478,0.002092050209205,,True,False
+Namibia,2010,2,488,0.0040983606557377,,True,False
+Namibia,2014,3,559,0.0053667262969588,,True,False
+Namibia,2018,2,558,0.003584229390681,,True,False
+Namibia,2022,3,635,0.0047244094488188,,True,False
+Nauru,1930,,138,,non-participation,False,False
+Nauru,1934,,183,,non-participation,False,False
+Nauru,1938,,177,,non-participation,False,False
+Nauru,1950,,198,,non-participation,False,False
+Nauru,1954,,208,,non-participation,False,False
+Nauru,1958,,226,,non-participation,False,False
+Nauru,1962,,254,,non-participation,False,False
+Nauru,1966,,259,,non-participation,False,False
+Nauru,1970,,290,,non-participation,False,False
+Nauru,1974,,296,,non-participation,False,False
+Nauru,1978,,313,,non-participation,False,False
+Nauru,1982,,305,,non-participation,False,False
+Nauru,1986,,377,,boycott-absence,False,False
+Nauru,1990,3,498,0.0060240963855421,,True,False
+Nauru,1994,3,412,0.0072815533980582,,True,False
+Nauru,1998,3,451,0.0066518847006651,,True,False
+Nauru,2002,15,623,0.0240770465489566,,True,False
+Nauru,2006,2,478,0.00418410041841,,True,False
+Nauru,2010,2,488,0.0040983606557377,,True,False
+Nauru,2014,1,559,0.0017889087656529,,True,False
+Nauru,2018,1,558,0.0017921146953405,,True,False
+Nauru,2022,1,635,0.0015748031496062,,True,False
+New Zealand,1930,6,138,0.0434782608695652,,True,False
+New Zealand,1934,3,183,0.0163934426229508,,True,False
+New Zealand,1938,16,177,0.0903954802259887,,True,False
+New Zealand,1950,40,198,0.202020202020202,,True,False
+New Zealand,1954,13,208,0.0625,,True,False
+New Zealand,1958,16,226,0.0707964601769911,,True,False
+New Zealand,1962,21,254,0.0826771653543307,,True,False
+New Zealand,1966,19,259,0.0733590733590733,,True,False
+New Zealand,1970,11,290,0.0379310344827586,,True,False
+New Zealand,1974,30,296,0.1013513513513513,,True,False
+New Zealand,1978,16,313,0.0511182108626198,,True,False
+New Zealand,1982,15,305,0.0491803278688524,,True,False
+New Zealand,1986,19,377,0.0503978779840848,,True,True
+New Zealand,1990,38,498,0.0763052208835341,,True,False
+New Zealand,1994,21,412,0.0509708737864077,,True,False
+New Zealand,1998,18,451,0.0399113082039911,,True,False
+New Zealand,2002,25,623,0.0401284109149277,,True,False
+New Zealand,2006,15,478,0.0313807531380753,,True,False
+New Zealand,2010,27,488,0.055327868852459,,True,False
+New Zealand,2014,35,559,0.0626118067978533,,True,False
+New Zealand,2018,29,558,0.0519713261648745,,True,False
+New Zealand,2022,37,635,0.058267716535433,,True,False
+Nigeria,1930,,138,,non-participation,False,False
+Nigeria,1934,,183,,non-participation,False,False
+Nigeria,1938,,177,,non-participation,False,False
+Nigeria,1950,1,198,0.005050505050505,,True,False
+Nigeria,1954,7,208,0.0336538461538461,,True,False
+Nigeria,1958,2,226,0.0088495575221238,,True,False
+Nigeria,1962,,254,,non-participation,False,False
+Nigeria,1966,10,259,0.0386100386100386,,True,False
+Nigeria,1970,2,290,0.0068965517241379,,True,False
+Nigeria,1974,10,296,0.0337837837837837,,True,False
+Nigeria,1978,,313,,non-participation,False,False
+Nigeria,1982,12,305,0.0393442622950819,,True,False
+Nigeria,1986,,377,,boycott-absence,False,False
+Nigeria,1990,25,498,0.0502008032128514,,True,False
+Nigeria,1994,33,412,0.0800970873786407,,True,False
+Nigeria,1998,,451,,non-participation,False,False
+Nigeria,2002,13,623,0.0208667736757624,,True,False
+Nigeria,2006,13,478,0.0271966527196652,,True,False
+Nigeria,2010,20,488,0.040983606557377,,True,False
+Nigeria,2014,19,559,0.033989266547406,,True,False
+Nigeria,2018,7,558,0.0125448028673835,,True,False
+Nigeria,2022,19,635,0.0299212598425196,,True,False
+Niue,1930,,138,,non-participation,False,False
+Niue,1934,,183,,non-participation,False,False
+Niue,1938,,177,,non-participation,False,False
+Niue,1950,,198,,non-participation,False,False
+Niue,1954,,208,,non-participation,False,False
+Niue,1958,,226,,non-participation,False,False
+Niue,1962,,254,,non-participation,False,False
+Niue,1966,,259,,non-participation,False,False
+Niue,1970,,290,,non-participation,False,False
+Niue,1974,,296,,non-participation,False,False
+Niue,1978,,313,,non-participation,False,False
+Niue,1982,,305,,non-participation,False,False
+Niue,1986,,377,,boycott-absence,False,False
+Niue,1990,,498,,non-participation,False,False
+Niue,1994,,412,,non-participation,False,False
+Niue,1998,,451,,non-participation,False,False
+Niue,2002,0,623,0.0,,True,False
+Niue,2006,0,478,0.0,,True,False
+Niue,2010,0,488,0.0,,True,False
+Niue,2014,0,559,0.0,,True,False
+Niue,2018,0,558,0.0,,True,False
+Niue,2022,1,635,0.0015748031496062,,True,False
+Norfolk Island,1930,,138,,non-participation,False,False
+Norfolk Island,1934,,183,,non-participation,False,False
+Norfolk Island,1938,,177,,non-participation,False,False
+Norfolk Island,1950,,198,,non-participation,False,False
+Norfolk Island,1954,,208,,non-participation,False,False
+Norfolk Island,1958,,226,,non-participation,False,False
+Norfolk Island,1962,,254,,non-participation,False,False
+Norfolk Island,1966,,259,,non-participation,False,False
+Norfolk Island,1970,,290,,non-participation,False,False
+Norfolk Island,1974,,296,,non-participation,False,False
+Norfolk Island,1978,,313,,non-participation,False,False
+Norfolk Island,1982,,305,,non-participation,False,False
+Norfolk Island,1986,0,377,0.0,,True,True
+Norfolk Island,1990,0,498,0.0,,True,False
+Norfolk Island,1994,1,412,0.0024271844660194,,True,False
+Norfolk Island,1998,0,451,0.0,,True,False
+Norfolk Island,2002,0,623,0.0,,True,False
+Norfolk Island,2006,0,478,0.0,,True,False
+Norfolk Island,2010,0,488,0.0,,True,False
+Norfolk Island,2014,0,559,0.0,,True,False
+Norfolk Island,2018,1,558,0.0017921146953405,,True,False
+Norfolk Island,2022,0,635,0.0,,True,False
+Northern Ireland,1930,,138,,non-participation,False,False
+Northern Ireland,1934,3,183,0.0163934426229508,,True,False
+Northern Ireland,1938,0,177,0.0,,True,False
+Northern Ireland,1950,,198,,non-participation,False,False
+Northern Ireland,1954,3,208,0.0144230769230769,,True,False
+Northern Ireland,1958,5,226,0.0221238938053097,,True,False
+Northern Ireland,1962,1,254,0.0039370078740157,,True,False
+Northern Ireland,1966,6,259,0.0231660231660231,,True,False
+Northern Ireland,1970,9,290,0.0310344827586206,,True,False
+Northern Ireland,1974,6,296,0.0202702702702702,,True,False
+Northern Ireland,1978,4,313,0.0127795527156549,,True,False
+Northern Ireland,1982,4,305,0.0131147540983606,,True,False
+Northern Ireland,1986,15,377,0.039787798408488,,True,True
+Northern Ireland,1990,9,498,0.0180722891566265,,True,False
+Northern Ireland,1994,7,412,0.0169902912621359,,True,False
+Northern Ireland,1998,4,451,0.0088691796008869,,True,False
+Northern Ireland,2002,3,623,0.0048154093097913,,True,False
+Northern Ireland,2006,1,478,0.002092050209205,,True,False
+Northern Ireland,2010,8,488,0.0163934426229508,,True,False
+Northern Ireland,2014,12,559,0.0214669051878354,,True,False
+Northern Ireland,2018,10,558,0.017921146953405,,True,False
+Northern Ireland,2022,17,635,0.026771653543307,,True,False
+Pakistan,1930,,138,,non-participation,False,False
+Pakistan,1934,,183,,non-participation,False,False
+Pakistan,1938,,177,,non-participation,False,False
+Pakistan,1950,,198,,non-participation,False,False
+Pakistan,1954,3,208,0.0144230769230769,,True,False
+Pakistan,1958,4,226,0.0176991150442477,,True,False
+Pakistan,1962,1,254,0.0039370078740157,,True,False
+Pakistan,1966,3,259,0.0115830115830115,,True,False
+Pakistan,1970,2,290,0.0068965517241379,,True,False
+Pakistan,1974,,296,,non-participation,False,False
+Pakistan,1978,,313,,non-participation,False,False
+Pakistan,1982,,305,,non-participation,False,False
+Pakistan,1986,,377,,boycott-absence,False,False
+Pakistan,1990,0,498,0.0,,True,False
+Pakistan,1994,1,412,0.0024271844660194,,True,False
+Pakistan,1998,1,451,0.0022172949002217,,True,False
+Pakistan,2002,4,623,0.0064205457463884,,True,False
+Pakistan,2006,3,478,0.006276150627615,,True,False
+Pakistan,2010,2,488,0.0040983606557377,,True,False
+Pakistan,2014,2,559,0.0035778175313059,,True,False
+Pakistan,2018,2,558,0.003584229390681,,True,False
+Pakistan,2022,3,635,0.0047244094488188,,True,False
+Papua New Guinea,1930,,138,,non-participation,False,False
+Papua New Guinea,1934,,183,,non-participation,False,False
+Papua New Guinea,1938,,177,,non-participation,False,False
+Papua New Guinea,1950,,198,,non-participation,False,False
+Papua New Guinea,1954,,208,,non-participation,False,False
+Papua New Guinea,1958,,226,,non-participation,False,False
+Papua New Guinea,1962,1,254,0.0039370078740157,,True,False
+Papua New Guinea,1966,0,259,0.0,,True,False
+Papua New Guinea,1970,0,290,0.0,,True,False
+Papua New Guinea,1974,0,296,0.0,,True,False
+Papua New Guinea,1978,1,313,0.0031948881789137,,True,False
+Papua New Guinea,1982,0,305,0.0,,True,False
+Papua New Guinea,1986,,377,,boycott-absence,False,False
+Papua New Guinea,1990,1,498,0.002008032128514,,True,False
+Papua New Guinea,1994,1,412,0.0024271844660194,,True,False
+Papua New Guinea,1998,1,451,0.0022172949002217,,True,False
+Papua New Guinea,2002,0,623,0.0,,True,False
+Papua New Guinea,2006,2,478,0.00418410041841,,True,False
+Papua New Guinea,2010,1,488,0.0020491803278688,,True,False
+Papua New Guinea,2014,2,559,0.0035778175313059,,True,False
+Papua New Guinea,2018,3,558,0.0053763440860215,,True,False
+Papua New Guinea,2022,1,635,0.0015748031496062,,True,False
+Rhodesia and Nyasaland,1930,,138,,non-participation,False,False
+Rhodesia and Nyasaland,1934,,183,,non-participation,False,False
+Rhodesia and Nyasaland,1938,,177,,non-participation,False,False
+Rhodesia and Nyasaland,1950,,198,,non-participation,False,False
+Rhodesia and Nyasaland,1954,,208,,non-participation,False,False
+Rhodesia and Nyasaland,1958,1,226,0.0044247787610619,,True,False
+Rhodesia and Nyasaland,1962,7,254,0.0275590551181102,,True,False
+Rhodesia and Nyasaland,1966,,259,,non-participation,False,False
+Rhodesia and Nyasaland,1970,,290,,non-participation,False,False
+Rhodesia and Nyasaland,1974,,296,,non-participation,False,False
+Rhodesia and Nyasaland,1978,,313,,non-participation,False,False
+Rhodesia and Nyasaland,1982,,305,,non-participation,False,False
+Rhodesia and Nyasaland,1986,,377,,boycott-absence,False,False
+Rhodesia and Nyasaland,1990,,498,,non-participation,False,False
+Rhodesia and Nyasaland,1994,,412,,non-participation,False,False
+Rhodesia and Nyasaland,1998,,451,,non-participation,False,False
+Rhodesia and Nyasaland,2002,,623,,non-participation,False,False
+Rhodesia and Nyasaland,2006,,478,,non-participation,False,False
+Rhodesia and Nyasaland,2010,,488,,non-participation,False,False
+Rhodesia and Nyasaland,2014,,559,,non-participation,False,False
+Rhodesia and Nyasaland,2018,,558,,non-participation,False,False
+Rhodesia and Nyasaland,2022,,635,,non-participation,False,False
+Saint Kitts and Nevis,1930,,138,,non-participation,False,False
+Saint Kitts and Nevis,1934,,183,,non-participation,False,False
+Saint Kitts and Nevis,1938,,177,,non-participation,False,False
+Saint Kitts and Nevis,1950,,198,,non-participation,False,False
+Saint Kitts and Nevis,1954,,208,,non-participation,False,False
+Saint Kitts and Nevis,1958,,226,,non-participation,False,False
+Saint Kitts and Nevis,1962,,254,,non-participation,False,False
+Saint Kitts and Nevis,1966,,259,,non-participation,False,False
+Saint Kitts and Nevis,1970,,290,,non-participation,False,False
+Saint Kitts and Nevis,1974,,296,,non-participation,False,False
+Saint Kitts and Nevis,1978,,313,,non-participation,False,False
+Saint Kitts and Nevis,1982,,305,,non-participation,False,False
+Saint Kitts and Nevis,1986,,377,,boycott-absence,False,False
+Saint Kitts and Nevis,1990,0,498,0.0,,True,False
+Saint Kitts and Nevis,1994,0,412,0.0,,True,False
+Saint Kitts and Nevis,1998,0,451,0.0,,True,False
+Saint Kitts and Nevis,2002,1,623,0.0016051364365971,,True,False
+Saint Kitts and Nevis,2006,0,478,0.0,,True,False
+Saint Kitts and Nevis,2010,0,488,0.0,,True,False
+Saint Kitts and Nevis,2014,0,559,0.0,,True,False
+Saint Kitts and Nevis,2018,0,558,0.0,,True,False
+Saint Kitts and Nevis,2022,0,635,0.0,,True,False
+Saint Lucia,1930,,138,,non-participation,False,False
+Saint Lucia,1934,,183,,non-participation,False,False
+Saint Lucia,1938,,177,,non-participation,False,False
+Saint Lucia,1950,,198,,non-participation,False,False
+Saint Lucia,1954,,208,,non-participation,False,False
+Saint Lucia,1958,,226,,non-participation,False,False
+Saint Lucia,1962,0,254,0.0,,True,False
+Saint Lucia,1966,,259,,non-participation,False,False
+Saint Lucia,1970,0,290,0.0,,True,False
+Saint Lucia,1974,,296,,non-participation,False,False
+Saint Lucia,1978,0,313,0.0,,True,False
+Saint Lucia,1982,,305,,non-participation,False,False
+Saint Lucia,1986,,377,,boycott-absence,False,False
+Saint Lucia,1990,,498,,non-participation,False,False
+Saint Lucia,1994,0,412,0.0,,True,False
+Saint Lucia,1998,0,451,0.0,,True,False
+Saint Lucia,2002,1,623,0.0016051364365971,,True,False
+Saint Lucia,2006,0,478,0.0,,True,False
+Saint Lucia,2010,1,488,0.0020491803278688,,True,False
+Saint Lucia,2014,1,559,0.0017889087656529,,True,False
+Saint Lucia,2018,1,558,0.0017921146953405,,True,False
+Saint Lucia,2022,1,635,0.0015748031496062,,True,False
+Saint Vincent and the Grenadines,1930,,138,,non-participation,False,False
+Saint Vincent and the Grenadines,1934,,183,,non-participation,False,False
+Saint Vincent and the Grenadines,1938,,177,,non-participation,False,False
+Saint Vincent and the Grenadines,1950,,198,,non-participation,False,False
+Saint Vincent and the Grenadines,1954,,208,,non-participation,False,False
+Saint Vincent and the Grenadines,1958,0,226,0.0,,True,False
+Saint Vincent and the Grenadines,1962,,254,,non-participation,False,False
+Saint Vincent and the Grenadines,1966,0,259,0.0,,True,False
+Saint Vincent and the Grenadines,1970,1,290,0.0034482758620689,,True,False
+Saint Vincent and the Grenadines,1974,1,296,0.0033783783783783,,True,False
+Saint Vincent and the Grenadines,1978,0,313,0.0,,True,False
+Saint Vincent and the Grenadines,1982,,305,,non-participation,False,False
+Saint Vincent and the Grenadines,1986,,377,,boycott-absence,False,False
+Saint Vincent and the Grenadines,1990,,498,,non-participation,False,False
+Saint Vincent and the Grenadines,1994,0,412,0.0,,True,False
+Saint Vincent and the Grenadines,1998,0,451,0.0,,True,False
+Saint Vincent and the Grenadines,2002,0,623,0.0,,True,False
+Saint Vincent and the Grenadines,2006,0,478,0.0,,True,False
+Saint Vincent and the Grenadines,2010,1,488,0.0020491803278688,,True,False
+Saint Vincent and the Grenadines,2014,0,559,0.0,,True,False
+Saint Vincent and the Grenadines,2018,0,558,0.0,,True,False
+Saint Vincent and the Grenadines,2022,0,635,0.0,,True,False
+Samoa,1930,,138,,non-participation,False,False
+Samoa,1934,,183,,non-participation,False,False
+Samoa,1938,,177,,non-participation,False,False
+Samoa,1950,,198,,non-participation,False,False
+Samoa,1954,,208,,non-participation,False,False
+Samoa,1958,,226,,non-participation,False,False
+Samoa,1962,,254,,non-participation,False,False
+Samoa,1966,,259,,non-participation,False,False
+Samoa,1970,,290,,non-participation,False,False
+Samoa,1974,2,296,0.0067567567567567,,True,False
+Samoa,1978,3,313,0.0095846645367412,,True,False
+Samoa,1982,0,305,0.0,,True,False
+Samoa,1986,0,377,0.0,,True,True
+Samoa,1990,2,498,0.0040160642570281,,True,False
+Samoa,1994,1,412,0.0024271844660194,,True,False
+Samoa,1998,0,451,0.0,,True,False
+Samoa,2002,3,623,0.0048154093097913,,True,False
+Samoa,2006,1,478,0.002092050209205,,True,False
+Samoa,2010,4,488,0.0081967213114754,,True,False
+Samoa,2014,3,559,0.0053667262969588,,True,False
+Samoa,2018,5,558,0.0089605734767025,,True,False
+Samoa,2022,5,635,0.0078740157480314,,True,False
+Scotland,1930,10,138,0.072463768115942,,True,False
+Scotland,1934,22,183,0.1202185792349726,,True,False
+Scotland,1938,4,177,0.0225988700564971,,True,False
+Scotland,1950,10,198,0.0505050505050505,,True,False
+Scotland,1954,13,208,0.0625,,True,False
+Scotland,1958,11,226,0.0486725663716814,,True,False
+Scotland,1962,12,254,0.0472440944881889,,True,False
+Scotland,1966,5,259,0.0193050193050193,,True,False
+Scotland,1970,19,290,0.0655172413793103,,True,False
+Scotland,1974,15,296,0.0506756756756756,,True,False
+Scotland,1978,11,313,0.0351437699680511,,True,False
+Scotland,1982,18,305,0.0590163934426229,,True,False
+Scotland,1986,31,377,0.0822281167108753,,True,True
+Scotland,1990,20,498,0.0401606425702811,,True,False
+Scotland,1994,10,412,0.0242718446601941,,True,False
+Scotland,1998,6,451,0.0133037694013303,,True,False
+Scotland,2002,26,623,0.0417335473515248,,True,False
+Scotland,2006,25,478,0.0523012552301255,,True,False
+Scotland,2010,13,488,0.026639344262295,,True,False
+Scotland,2014,41,559,0.073345259391771,,True,False
+Scotland,2018,32,558,0.057347670250896,,True,False
+Scotland,2022,40,635,0.0629921259842519,,True,False
+Seychelles,1930,,138,,non-participation,False,False
+Seychelles,1934,,183,,non-participation,False,False
+Seychelles,1938,,177,,non-participation,False,False
+Seychelles,1950,,198,,non-participation,False,False
+Seychelles,1954,,208,,non-participation,False,False
+Seychelles,1958,,226,,non-participation,False,False
+Seychelles,1962,,254,,non-participation,False,False
+Seychelles,1966,,259,,non-participation,False,False
+Seychelles,1970,,290,,non-participation,False,False
+Seychelles,1974,,296,,non-participation,False,False
+Seychelles,1978,,313,,non-participation,False,False
+Seychelles,1982,,305,,non-participation,False,False
+Seychelles,1986,,377,,boycott-absence,False,False
+Seychelles,1990,0,498,0.0,,True,False
+Seychelles,1994,1,412,0.0024271844660194,,True,False
+Seychelles,1998,2,451,0.0044345898004434,,True,False
+Seychelles,2002,0,623,0.0,,True,False
+Seychelles,2006,2,478,0.00418410041841,,True,False
+Seychelles,2010,1,488,0.0020491803278688,,True,False
+Seychelles,2014,0,559,0.0,,True,False
+Seychelles,2018,1,558,0.0017921146953405,,True,False
+Seychelles,2022,0,635,0.0,,True,False
+Singapore,1930,,138,,non-participation,False,False
+Singapore,1934,,183,,non-participation,False,False
+Singapore,1938,,177,,non-participation,False,False
+Singapore,1950,,198,,non-participation,False,False
+Singapore,1954,,208,,non-participation,False,False
+Singapore,1958,2,226,0.0088495575221238,,True,False
+Singapore,1962,2,254,0.0078740157480314,,True,False
+Singapore,1966,0,259,0.0,,True,False
+Singapore,1970,2,290,0.0068965517241379,,True,False
+Singapore,1974,1,296,0.0033783783783783,,True,False
+Singapore,1978,0,313,0.0,,True,False
+Singapore,1982,1,305,0.0032786885245901,,True,False
+Singapore,1986,1,377,0.0026525198938992,,True,True
+Singapore,1990,0,498,0.0,,True,False
+Singapore,1994,0,412,0.0,,True,False
+Singapore,1998,0,451,0.0,,True,False
+Singapore,2002,0,623,0.0,,True,False
+Singapore,2006,0,478,0.0,,True,False
+Singapore,2010,2,488,0.0040983606557377,,True,False
+Singapore,2014,2,559,0.0035778175313059,,True,False
+Singapore,2018,1,558,0.0017921146953405,,True,False
+Singapore,2022,2,635,0.0031496062992125,,True,False
+Solomon Islands,1930,,138,,non-participation,False,False
+Solomon Islands,1934,,183,,non-participation,False,False
+Solomon Islands,1938,,177,,non-participation,False,False
+Solomon Islands,1950,,198,,non-participation,False,False
+Solomon Islands,1954,,208,,non-participation,False,False
+Solomon Islands,1958,,226,,non-participation,False,False
+Solomon Islands,1962,,254,,non-participation,False,False
+Solomon Islands,1966,,259,,non-participation,False,False
+Solomon Islands,1970,,290,,non-participation,False,False
+Solomon Islands,1974,,296,,non-participation,False,False
+Solomon Islands,1978,,313,,non-participation,False,False
+Solomon Islands,1982,0,305,0.0,,True,False
+Solomon Islands,1986,,377,,boycott-absence,False,False
+Solomon Islands,1990,0,498,0.0,,True,False
+Solomon Islands,1994,0,412,0.0,,True,False
+Solomon Islands,1998,0,451,0.0,,True,False
+Solomon Islands,2002,0,623,0.0,,True,False
+Solomon Islands,2006,0,478,0.0,,True,False
+Solomon Islands,2010,0,488,0.0,,True,False
+Solomon Islands,2014,0,559,0.0,,True,False
+Solomon Islands,2018,1,558,0.0017921146953405,,True,False
+Solomon Islands,2022,0,635,0.0,,True,False
+South Africa,1930,17,138,0.1231884057971014,,True,False
+South Africa,1934,21,183,0.1147540983606557,,True,False
+South Africa,1938,21,177,0.1186440677966101,,True,False
+South Africa,1950,16,198,0.0808080808080808,,True,False
+South Africa,1954,28,208,0.1346153846153846,,True,False
+South Africa,1958,23,226,0.1017699115044247,,True,False
+South Africa,1962,,254,,non-participation,False,False
+South Africa,1966,,259,,non-participation,False,False
+South Africa,1970,,290,,non-participation,False,False
+South Africa,1974,,296,,non-participation,False,False
+South Africa,1978,,313,,non-participation,False,False
+South Africa,1982,,305,,non-participation,False,False
+South Africa,1986,,377,,boycott-absence,False,False
+South Africa,1990,,498,,non-participation,False,False
+South Africa,1994,10,412,0.0242718446601941,,True,False
+South Africa,1998,23,451,0.0509977827050997,,True,False
+South Africa,2002,32,623,0.0513643659711075,,True,False
+South Africa,2006,32,478,0.0669456066945606,,True,False
+South Africa,2010,25,488,0.0512295081967213,,True,False
+South Africa,2014,33,559,0.0590339892665474,,True,False
+South Africa,2018,32,558,0.057347670250896,,True,False
+South Africa,2022,23,635,0.0362204724409448,,True,False
+Sri Lanka,1930,,138,,non-participation,False,False
+Sri Lanka,1934,,183,,non-participation,False,False
+Sri Lanka,1938,1,177,0.0056497175141242,,True,False
+Sri Lanka,1950,4,198,0.0202020202020202,,True,False
+Sri Lanka,1954,,208,,non-participation,False,False
+Sri Lanka,1958,0,226,0.0,,True,False
+Sri Lanka,1962,0,254,0.0,,True,False
+Sri Lanka,1966,0,259,0.0,,True,False
+Sri Lanka,1970,0,290,0.0,,True,False
+Sri Lanka,1974,,296,,non-participation,False,False
+Sri Lanka,1978,0,313,0.0,,True,False
+Sri Lanka,1982,0,305,0.0,,True,False
+Sri Lanka,1986,,377,,boycott-absence,False,False
+Sri Lanka,1990,0,498,0.0,,True,False
+Sri Lanka,1994,0,412,0.0,,True,False
+Sri Lanka,1998,2,451,0.0044345898004434,,True,False
+Sri Lanka,2002,0,623,0.0,,True,False
+Sri Lanka,2006,1,478,0.002092050209205,,True,False
+Sri Lanka,2010,2,488,0.0040983606557377,,True,False
+Sri Lanka,2014,1,559,0.0017889087656529,,True,False
+Sri Lanka,2018,6,558,0.010752688172043,,True,False
+Sri Lanka,2022,3,635,0.0047244094488188,,True,False
+Tanzania,1930,,138,,non-participation,False,False
+Tanzania,1934,,183,,non-participation,False,False
+Tanzania,1938,,177,,non-participation,False,False
+Tanzania,1950,,198,,non-participation,False,False
+Tanzania,1954,,208,,non-participation,False,False
+Tanzania,1958,,226,,non-participation,False,False
+Tanzania,1962,,254,,non-participation,False,False
+Tanzania,1966,0,259,0.0,,True,False
+Tanzania,1970,1,290,0.0034482758620689,,True,False
+Tanzania,1974,2,296,0.0067567567567567,,True,False
+Tanzania,1978,2,313,0.0063897763578274,,True,False
+Tanzania,1982,5,305,0.0163934426229508,,True,False
+Tanzania,1986,,377,,boycott-absence,False,False
+Tanzania,1990,3,498,0.0060240963855421,,True,False
+Tanzania,1994,1,412,0.0024271844660194,,True,False
+Tanzania,1998,3,451,0.0066518847006651,,True,False
+Tanzania,2002,2,623,0.0032102728731942,,True,False
+Tanzania,2006,2,478,0.00418410041841,,True,False
+Tanzania,2010,0,488,0.0,,True,False
+Tanzania,2014,0,559,0.0,,True,False
+Tanzania,2018,0,558,0.0,,True,False
+Tanzania,2022,3,635,0.0047244094488188,,True,False
+Tonga,1930,,138,,non-participation,False,False
+Tonga,1934,,183,,non-participation,False,False
+Tonga,1938,,177,,non-participation,False,False
+Tonga,1950,,198,,non-participation,False,False
+Tonga,1954,,208,,non-participation,False,False
+Tonga,1958,,226,,non-participation,False,False
+Tonga,1962,,254,,non-participation,False,False
+Tonga,1966,,259,,non-participation,False,False
+Tonga,1970,,290,,non-participation,False,False
+Tonga,1974,0,296,0.0,,True,False
+Tonga,1978,,313,,non-participation,False,False
+Tonga,1982,0,305,0.0,,True,False
+Tonga,1986,,377,,boycott-absence,False,False
+Tonga,1990,0,498,0.0,,True,False
+Tonga,1994,1,412,0.0024271844660194,,True,False
+Tonga,1998,0,451,0.0,,True,False
+Tonga,2002,0,623,0.0,,True,False
+Tonga,2006,0,478,0.0,,True,False
+Tonga,2010,2,488,0.0040983606557377,,True,False
+Tonga,2014,0,559,0.0,,True,False
+Tonga,2018,0,558,0.0,,True,False
+Tonga,2022,0,635,0.0,,True,False
+Trinidad and Tobago,1930,,138,,non-participation,False,False
+Trinidad and Tobago,1934,0,183,0.0,,True,False
+Trinidad and Tobago,1938,0,177,0.0,,True,False
+Trinidad and Tobago,1950,,198,,non-participation,False,False
+Trinidad and Tobago,1954,4,208,0.0192307692307692,,True,False
+Trinidad and Tobago,1958,1,226,0.0044247787610619,,True,False
+Trinidad and Tobago,1962,2,254,0.0078740157480314,,True,False
+Trinidad and Tobago,1966,9,259,0.0347490347490347,,True,False
+Trinidad and Tobago,1970,7,290,0.0241379310344827,,True,False
+Trinidad and Tobago,1974,2,296,0.0067567567567567,,True,False
+Trinidad and Tobago,1978,3,313,0.0095846645367412,,True,False
+Trinidad and Tobago,1982,0,305,0.0,,True,False
+Trinidad and Tobago,1986,,377,,boycott-absence,False,False
+Trinidad and Tobago,1990,0,498,0.0,,True,False
+Trinidad and Tobago,1994,2,412,0.0048543689320388,,True,False
+Trinidad and Tobago,1998,3,451,0.0066518847006651,,True,False
+Trinidad and Tobago,2002,1,623,0.0016051364365971,,True,False
+Trinidad and Tobago,2006,2,478,0.00418410041841,,True,False
+Trinidad and Tobago,2010,4,488,0.0081967213114754,,True,False
+Trinidad and Tobago,2014,8,559,0.0143112701252236,,True,False
+Trinidad and Tobago,2018,3,558,0.0053763440860215,,True,False
+Trinidad and Tobago,2022,6,635,0.0094488188976377,,True,False
+Uganda,1930,,138,,non-participation,False,False
+Uganda,1934,,183,,non-participation,False,False
+Uganda,1938,,177,,non-participation,False,False
+Uganda,1950,,198,,non-participation,False,False
+Uganda,1954,1,208,0.0048076923076923,,True,False
+Uganda,1958,1,226,0.0044247787610619,,True,False
+Uganda,1962,6,254,0.0236220472440944,,True,False
+Uganda,1966,3,259,0.0115830115830115,,True,False
+Uganda,1970,7,290,0.0241379310344827,,True,False
+Uganda,1974,9,296,0.0304054054054054,,True,False
+Uganda,1978,,313,,non-participation,False,False
+Uganda,1982,3,305,0.0098360655737704,,True,False
+Uganda,1986,,377,,boycott-absence,False,False
+Uganda,1990,4,498,0.0080321285140562,,True,False
+Uganda,1994,2,412,0.0048543689320388,,True,False
+Uganda,1998,1,451,0.0022172949002217,,True,False
+Uganda,2002,2,623,0.0032102728731942,,True,False
+Uganda,2006,3,478,0.006276150627615,,True,False
+Uganda,2010,2,488,0.0040983606557377,,True,False
+Uganda,2014,5,559,0.0089445438282647,,True,False
+Uganda,2018,7,558,0.0125448028673835,,True,False
+Uganda,2022,5,635,0.0078740157480314,,True,False
+Vanuatu,1930,,138,,non-participation,False,False
+Vanuatu,1934,,183,,non-participation,False,False
+Vanuatu,1938,,177,,non-participation,False,False
+Vanuatu,1950,,198,,non-participation,False,False
+Vanuatu,1954,,208,,non-participation,False,False
+Vanuatu,1958,,226,,non-participation,False,False
+Vanuatu,1962,,254,,non-participation,False,False
+Vanuatu,1966,,259,,non-participation,False,False
+Vanuatu,1970,,290,,non-participation,False,False
+Vanuatu,1974,,296,,non-participation,False,False
+Vanuatu,1978,,313,,non-participation,False,False
+Vanuatu,1982,0,305,0.0,,True,False
+Vanuatu,1986,0,377,0.0,,True,True
+Vanuatu,1990,0,498,0.0,,True,False
+Vanuatu,1994,0,412,0.0,,True,False
+Vanuatu,1998,0,451,0.0,,True,False
+Vanuatu,2002,0,623,0.0,,True,False
+Vanuatu,2006,0,478,0.0,,True,False
+Vanuatu,2010,0,488,0.0,,True,False
+Vanuatu,2014,0,559,0.0,,True,False
+Vanuatu,2018,1,558,0.0017921146953405,,True,False
+Vanuatu,2022,0,635,0.0,,True,False
+Wales,1930,3,138,0.0217391304347826,,True,False
+Wales,1934,6,183,0.0327868852459016,,True,False
+Wales,1938,3,177,0.0169491525423728,,True,False
+Wales,1950,1,198,0.005050505050505,,True,False
+Wales,1954,6,208,0.0288461538461538,,True,False
+Wales,1958,8,226,0.0353982300884955,,True,False
+Wales,1962,5,254,0.0196850393700787,,True,False
+Wales,1966,5,259,0.0193050193050193,,True,False
+Wales,1970,12,290,0.0413793103448275,,True,False
+Wales,1974,8,296,0.027027027027027,,True,False
+Wales,1978,7,313,0.0223642172523961,,True,False
+Wales,1982,6,305,0.0196721311475409,,True,False
+Wales,1986,24,377,0.0636604774535809,,True,True
+Wales,1990,22,498,0.0441767068273092,,True,False
+Wales,1994,14,412,0.0339805825242718,,True,False
+Wales,1998,12,451,0.0266075388026607,,True,False
+Wales,2002,25,623,0.0401284109149277,,True,False
+Wales,2006,15,478,0.0313807531380753,,True,False
+Wales,2010,17,488,0.0348360655737704,,True,False
+Wales,2014,23,559,0.0411449016100178,,True,False
+Wales,2018,22,558,0.039426523297491,,True,False
+Wales,2022,20,635,0.0314960629921259,,True,False
+Zambia,1930,,138,,non-participation,False,False
+Zambia,1934,,183,,non-participation,False,False
+Zambia,1938,,177,,non-participation,False,False
+Zambia,1950,,198,,non-participation,False,False
+Zambia,1954,6,208,0.0288461538461538,,True,False
+Zambia,1958,1,226,0.0044247787610619,,True,False
+Zambia,1962,,254,,non-participation,False,False
+Zambia,1966,,259,,non-participation,False,False
+Zambia,1970,4,290,0.0137931034482758,,True,False
+Zambia,1974,3,296,0.0101351351351351,,True,False
+Zambia,1978,4,313,0.0127795527156549,,True,False
+Zambia,1982,6,305,0.0196721311475409,,True,False
+Zambia,1986,,377,,boycott-absence,False,False
+Zambia,1990,3,498,0.0060240963855421,,True,False
+Zambia,1994,4,412,0.0097087378640776,,True,False
+Zambia,1998,1,451,0.0022172949002217,,True,False
+Zambia,2002,4,623,0.0064205457463884,,True,False
+Zambia,2006,0,478,0.0,,True,False
+Zambia,2010,0,488,0.0,,True,False
+Zambia,2014,2,559,0.0035778175313059,,True,False
+Zambia,2018,0,558,0.0,,True,False
+Zambia,2022,3,635,0.0047244094488188,,True,False
+Zimbabwe,1930,,138,,non-participation,False,False
+Zimbabwe,1934,2,183,0.0109289617486338,,True,False
+Zimbabwe,1938,2,177,0.0112994350282485,,True,False
+Zimbabwe,1950,1,198,0.005050505050505,,True,False
+Zimbabwe,1954,5,208,0.0240384615384615,,True,False
+Zimbabwe,1958,1,226,0.0044247787610619,,True,False
+Zimbabwe,1962,,254,,non-participation,False,False
+Zimbabwe,1966,,259,,non-participation,False,False
+Zimbabwe,1970,,290,,non-participation,False,False
+Zimbabwe,1974,,296,,non-participation,False,False
+Zimbabwe,1978,,313,,non-participation,False,False
+Zimbabwe,1982,1,305,0.0032786885245901,,True,False
+Zimbabwe,1986,,377,,boycott-absence,False,False
+Zimbabwe,1990,2,498,0.0040160642570281,,True,False
+Zimbabwe,1994,4,412,0.0097087378640776,,True,False
+Zimbabwe,1998,4,451,0.0088691796008869,,True,False
+Zimbabwe,2002,2,623,0.0032102728731942,,True,False
+Zimbabwe,2006,0,478,0.0,,True,False
+Zimbabwe,2010,,488,,non-participation,False,False
+Zimbabwe,2014,,559,,non-participation,False,False
+Zimbabwe,2018,,558,,non-participation,False,False
+Zimbabwe,2022,,635,,non-participation,False,False

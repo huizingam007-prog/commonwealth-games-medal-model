@@ -1,0 +1,63 @@
+country,windows,tier
+Australia,19,KEPT
+Canada,19,KEPT
+England,19,KEPT
+New Zealand,19,KEPT
+Scotland,19,KEPT
+Wales,19,KEPT
+Northern Ireland,15,KEPT
+Isle of Man,14,KEPT
+Jersey,14,KEPT
+Singapore,14,KEPT
+Bermuda,12,KEPT
+Fiji,12,KEPT
+Barbados,11,KEPT
+Eswatini,11,KEPT
+Ghana,11,KEPT
+Guernsey,11,KEPT
+Jamaica,11,KEPT
+Kenya,11,KEPT
+Malawi,11,KEPT
+Trinidad and Tobago,11,KEPT
+Malaysia,10,KEPT
+Mauritius,10,KEPT
+Samoa,10,KEPT
+Cayman Islands,9,KEPT
+Papua New Guinea,9,KEPT
+Uganda,9,KEPT
+Bahamas,8,KEPT
+Botswana,8,KEPT
+Guyana,8,KEPT
+India,8,KEPT
+Malta,8,KEPT
+Pakistan,8,KEPT
+South Africa,8,KEPT
+Tanzania,8,KEPT
+Vanuatu,8,KEPT
+Cook Islands,7,MARGINAL
+Gambia,7,MARGINAL
+Lesotho,7,MARGINAL
+Norfolk Island,7,MARGINAL
+Sri Lanka,7,MARGINAL
+Zambia,7,MARGINAL
+British Virgin Islands,6,MARGINAL
+Cyprus,6,MARGINAL
+Nauru,6,MARGINAL
+Saint Kitts and Nevis,6,MARGINAL
+Saint Vincent and the Grenadines,6,MARGINAL
+Seychelles,6,MARGINAL
+Solomon Islands,6,MARGINAL
+Tonga,6,MARGINAL
+Dominica,5,MARGINAL
+Grenada,5,MARGINAL
+Namibia,5,MARGINAL
+Saint Lucia,5,MARGINAL
+Cameroon,4,MARGINAL
+Hong Kong,4,MARGINAL
+Kiribati,4,MARGINAL
+Mozambique,4,MARGINAL
+Zimbabwe,4,MARGINAL
+Nigeria,3,TRIVIAL
+Niue,3,TRIVIAL
+Ireland,0,TRIVIAL
+Rhodesia and Nyasaland,0,TRIVIAL

@@ -1,0 +1,221 @@
+sport,year,url_attempted,status,n_nations,total_medals
+athletics,1930,https://en.wikipedia.org/wiki/Athletics_at_the_1930_British_Empire_Games,ok,8,63
+athletics,1934,https://en.wikipedia.org/wiki/Athletics_at_the_1934_British_Empire_Games,ok,9,90
+athletics,1938,https://en.wikipedia.org/wiki/Athletics_at_the_1938_British_Empire_Games,ok,7,84
+athletics,1950,https://en.wikipedia.org/wiki/Athletics_at_the_1950_British_Empire_Games,ok,9,84
+athletics,1954,https://en.wikipedia.org/wiki/Athletics_at_the_1954_British_Empire_and_Commonwealth_Games,ok,14,87
+athletics,1958,https://en.wikipedia.org/wiki/Athletics_at_the_1958_British_Empire_and_Commonwealth_Games,ok,13,87
+athletics,1962,https://en.wikipedia.org/wiki/Athletics_at_the_1962_British_Empire_and_Commonwealth_Games,ok,14,93
+athletics,1966,https://en.wikipedia.org/wiki/Athletics_at_the_1966_British_Empire_and_Commonwealth_Games,ok,17,102
+athletics,1970,https://en.wikipedia.org/wiki/Athletics_at_the_1970_British_Commonwealth_Games,ok,15,108
+athletics,1974,https://en.wikipedia.org/wiki/Athletics_at_the_1974_British_Commonwealth_Games,ok,15,111
+athletics,1978,https://en.wikipedia.org/wiki/Athletics_at_the_1978_Commonwealth_Games,ok,13,115
+athletics,1982,https://en.wikipedia.org/wiki/Athletics_at_the_1982_Commonwealth_Games,ok,14,117
+athletics,1986,https://en.wikipedia.org/wiki/Athletics_at_the_1986_Commonwealth_Games,ok,7,124
+athletics,1990,https://en.wikipedia.org/wiki/Athletics_at_the_1990_Commonwealth_Games,ok,14,127
+athletics,1994,https://en.wikipedia.org/wiki/Athletics_at_the_1994_Commonwealth_Games,ok,15,132
+athletics,1998,https://en.wikipedia.org/wiki/Athletics_at_the_1998_Commonwealth_Games,ok,23,139
+athletics,2002,https://en.wikipedia.org/wiki/Athletics_at_the_2002_Commonwealth_Games,ok,23,146
+athletics,2006,https://en.wikipedia.org/wiki/Athletics_at_the_2006_Commonwealth_Games,ok,23,160
+athletics,2010,https://en.wikipedia.org/wiki/Athletics_at_the_2010_Commonwealth_Games,ok,24,159
+athletics,2014,https://en.wikipedia.org/wiki/Athletics_at_the_2014_Commonwealth_Games,ok,21,151
+athletics,2018,https://en.wikipedia.org/wiki/Athletics_at_the_2018_Commonwealth_Games,ok,26,174
+athletics,2022,https://en.wikipedia.org/wiki/Athletics_at_the_2022_Commonwealth_Games,ok,32,173
+swimming,1930,https://en.wikipedia.org/wiki/Swimming_at_the_1930_British_Empire_Games,ok,7,43
+swimming,1934,https://en.wikipedia.org/wiki/Swimming_at_the_1934_British_Empire_Games,ok,8,51
+swimming,1938,https://en.wikipedia.org/wiki/Swimming_at_the_1938_British_Empire_Games,ok,8,51
+swimming,1950,https://en.wikipedia.org/wiki/Swimming_at_the_1950_British_Empire_Games,ok,7,53
+swimming,1954,https://en.wikipedia.org/wiki/Swimming_at_the_1954_British_Empire_and_Commonwealth_Games,ok,11,51
+swimming,1958,https://en.wikipedia.org/wiki/Swimming_at_the_1958_British_Empire_and_Commonwealth_Games,ok,6,57
+swimming,1962,https://en.wikipedia.org/wiki/Swimming_at_the_1962_British_Empire_and_Commonwealth_Games,ok,5,81
+swimming,1966,https://en.wikipedia.org/wiki/Swimming_at_the_1966_British_Empire_and_Commonwealth_Games,ok,5,84
+swimming,1970,https://en.wikipedia.org/wiki/Swimming_at_the_1970_British_Commonwealth_Games,ok,7,87
+swimming,1974,https://en.wikipedia.org/wiki/Swimming_at_the_1974_British_Commonwealth_Games,ok,7,87
+swimming,1978,https://en.wikipedia.org/wiki/Swimming_at_the_1978_Commonwealth_Games,ok,4,87
+swimming,1982,https://en.wikipedia.org/wiki/Swimming_at_the_1982_Commonwealth_Games,ok,5,87
+swimming,1986,https://en.wikipedia.org/wiki/Swimming_at_the_1986_Commonwealth_Games,ok,5,90
+swimming,1990,https://en.wikipedia.org/wiki/Swimming_at_the_1990_Commonwealth_Games,ok,4,96
+swimming,1994,https://en.wikipedia.org/wiki/Swimming_at_the_1994_Commonwealth_Games,ok,6,102
+swimming,1998,https://en.wikipedia.org/wiki/Swimming_at_the_1998_Commonwealth_Games,ok,6,96
+swimming,2002,https://en.wikipedia.org/wiki/Swimming_at_the_2002_Commonwealth_Games,ok,10,126
+swimming,2006,https://en.wikipedia.org/wiki/Swimming_at_the_2006_Commonwealth_Games,ok,8,127
+swimming,2010,https://en.wikipedia.org/wiki/Swimming_at_the_2010_Commonwealth_Games,ok,10,133
+swimming,2014,https://en.wikipedia.org/wiki/Swimming_at_the_2014_Commonwealth_Games,ok,10,133
+swimming,2018,https://en.wikipedia.org/wiki/Swimming_at_the_2018_Commonwealth_Games,ok,10,149
+swimming,2022,https://en.wikipedia.org/wiki/Swimming_at_the_2022_Commonwealth_Games,ok,9,156
+3x3 basketball,1930,https://en.wikipedia.org/wiki/3x3_basketball_at_the_1930_British_Empire_Games,404,0,0
+3x3 basketball,1934,https://en.wikipedia.org/wiki/3x3_basketball_at_the_1934_British_Empire_Games,404,0,0
+3x3 basketball,1938,https://en.wikipedia.org/wiki/3x3_basketball_at_the_1938_British_Empire_Games,404,0,0
+3x3 basketball,1950,https://en.wikipedia.org/wiki/3x3_basketball_at_the_1950_British_Empire_Games,404,0,0
+3x3 basketball,1954,https://en.wikipedia.org/wiki/3x3_basketball_at_the_1954_British_Empire_and_Commonwealth_Games,404,0,0
+3x3 basketball,1958,https://en.wikipedia.org/wiki/3x3_basketball_at_the_1958_British_Empire_and_Commonwealth_Games,404,0,0
+3x3 basketball,1962,https://en.wikipedia.org/wiki/3x3_basketball_at_the_1962_British_Empire_and_Commonwealth_Games,404,0,0
+3x3 basketball,1966,https://en.wikipedia.org/wiki/3x3_basketball_at_the_1966_British_Empire_and_Commonwealth_Games,404,0,0
+3x3 basketball,1970,https://en.wikipedia.org/wiki/3x3_basketball_at_the_1970_British_Commonwealth_Games,404,0,0
+3x3 basketball,1974,https://en.wikipedia.org/wiki/3x3_basketball_at_the_1974_British_Commonwealth_Games,404,0,0
+3x3 basketball,1978,https://en.wikipedia.org/wiki/3x3_basketball_at_the_1978_Commonwealth_Games,404,0,0
+3x3 basketball,1982,https://en.wikipedia.org/wiki/3x3_basketball_at_the_1982_Commonwealth_Games,404,0,0
+3x3 basketball,1986,https://en.wikipedia.org/wiki/3x3_basketball_at_the_1986_Commonwealth_Games,404,0,0
+3x3 basketball,1990,https://en.wikipedia.org/wiki/3x3_basketball_at_the_1990_Commonwealth_Games,404,0,0
+3x3 basketball,1994,https://en.wikipedia.org/wiki/3x3_basketball_at_the_1994_Commonwealth_Games,404,0,0
+3x3 basketball,1998,https://en.wikipedia.org/wiki/3x3_basketball_at_the_1998_Commonwealth_Games,404,0,0
+3x3 basketball,2002,https://en.wikipedia.org/wiki/3x3_basketball_at_the_2002_Commonwealth_Games,404,0,0
+3x3 basketball,2006,https://en.wikipedia.org/wiki/3x3_basketball_at_the_2006_Commonwealth_Games,404,0,0
+3x3 basketball,2010,https://en.wikipedia.org/wiki/3x3_basketball_at_the_2010_Commonwealth_Games,404,0,0
+3x3 basketball,2014,https://en.wikipedia.org/wiki/3x3_basketball_at_the_2014_Commonwealth_Games,404,0,0
+3x3 basketball,2018,https://en.wikipedia.org/wiki/3x3_basketball_at_the_2018_Commonwealth_Games,404,0,0
+3x3 basketball,2022,https://en.wikipedia.org/wiki/3x3_basketball_at_the_2022_Commonwealth_Games,ok,3,12
+artistic gymnastics,1930,https://en.wikipedia.org/wiki/Gymnastics_at_the_1930_British_Empire_Games,404,0,0
+artistic gymnastics,1934,https://en.wikipedia.org/wiki/Gymnastics_at_the_1934_British_Empire_Games,404,0,0
+artistic gymnastics,1938,https://en.wikipedia.org/wiki/Gymnastics_at_the_1938_British_Empire_Games,404,0,0
+artistic gymnastics,1950,https://en.wikipedia.org/wiki/Gymnastics_at_the_1950_British_Empire_Games,404,0,0
+artistic gymnastics,1954,https://en.wikipedia.org/wiki/Gymnastics_at_the_1954_British_Empire_and_Commonwealth_Games,404,0,0
+artistic gymnastics,1958,https://en.wikipedia.org/wiki/Gymnastics_at_the_1958_British_Empire_and_Commonwealth_Games,404,0,0
+artistic gymnastics,1962,https://en.wikipedia.org/wiki/Gymnastics_at_the_1962_British_Empire_and_Commonwealth_Games,404,0,0
+artistic gymnastics,1966,https://en.wikipedia.org/wiki/Gymnastics_at_the_1966_British_Empire_and_Commonwealth_Games,404,0,0
+artistic gymnastics,1970,https://en.wikipedia.org/wiki/Gymnastics_at_the_1970_British_Commonwealth_Games,404,0,0
+artistic gymnastics,1974,https://en.wikipedia.org/wiki/Gymnastics_at_the_1974_British_Commonwealth_Games,404,0,0
+artistic gymnastics,1978,https://en.wikipedia.org/wiki/Gymnastics_at_the_1978_Commonwealth_Games,ok,4,11
+artistic gymnastics,1982,https://en.wikipedia.org/wiki/Gymnastics_at_the_1982_Commonwealth_Games,404,0,0
+artistic gymnastics,1986,https://en.wikipedia.org/wiki/Gymnastics_at_the_1986_Commonwealth_Games,404,0,0
+artistic gymnastics,1990,https://en.wikipedia.org/wiki/Gymnastics_at_the_1990_Commonwealth_Games,ok,4,35
+artistic gymnastics,1994,https://en.wikipedia.org/wiki/Gymnastics_at_the_1994_Commonwealth_Games,ok,3,6
+artistic gymnastics,1998,https://en.wikipedia.org/wiki/Gymnastics_at_the_1998_Commonwealth_Games,ok,4,42
+artistic gymnastics,2002,https://en.wikipedia.org/wiki/Gymnastics_at_the_2002_Commonwealth_Games,ok,6,41
+artistic gymnastics,2006,https://en.wikipedia.org/wiki/Gymnastics_at_the_2006_Commonwealth_Games,ok,8,42
+artistic gymnastics,2010,https://en.wikipedia.org/wiki/Gymnastics_at_the_2010_Commonwealth_Games,ok,7,42
+artistic gymnastics,2014,https://en.wikipedia.org/wiki/Gymnastics_at_the_2014_Commonwealth_Games,ok,8,42
+artistic gymnastics,2018,https://en.wikipedia.org/wiki/Gymnastics_at_the_2018_Commonwealth_Games,ok,7,42
+artistic gymnastics,2022,https://en.wikipedia.org/wiki/Gymnastics_at_the_2022_Commonwealth_Games,ok,7,42
+boxing,1930,https://en.wikipedia.org/wiki/Boxing_at_the_1930_British_Empire_Games,ok,5,23
+boxing,1934,https://en.wikipedia.org/wiki/Boxing_at_the_1934_British_Empire_Games,ok,8,24
+boxing,1938,https://en.wikipedia.org/wiki/Boxing_at_the_1938_British_Empire_Games,ok,9,24
+boxing,1950,https://en.wikipedia.org/wiki/Boxing_at_the_1950_British_Empire_Games,ok,8,23
+boxing,1954,https://en.wikipedia.org/wiki/Boxing_at_the_1954_British_Empire_and_Commonwealth_Games,ok,12,30
+boxing,1958,https://en.wikipedia.org/wiki/Boxing_at_the_1958_British_Empire_and_Commonwealth_Games,ok,19,40
+boxing,1962,https://en.wikipedia.org/wiki/Boxing_at_the_1962_British_Empire_and_Commonwealth_Games,ok,14,38
+boxing,1966,https://en.wikipedia.org/wiki/Boxing_at_the_1966_British_Empire_and_Commonwealth_Games,ok,11,40
+boxing,1970,https://en.wikipedia.org/wiki/Boxing_at_the_1970_British_Commonwealth_Games,ok,17,44
+boxing,1974,https://en.wikipedia.org/wiki/Boxing_at_the_1974_British_Commonwealth_Games,ok,15,44
+boxing,1978,https://en.wikipedia.org/wiki/Boxing_at_the_1978_Commonwealth_Games,ok,15,43
+boxing,1982,https://en.wikipedia.org/wiki/Boxing_at_the_1982_Commonwealth_Games,ok,15,44
+boxing,1986,https://en.wikipedia.org/wiki/Boxing_at_the_1986_Commonwealth_Games,ok,10,47
+boxing,1990,https://en.wikipedia.org/wiki/Boxing_at_the_1990_Commonwealth_Games,ok,16,48
+boxing,1994,https://en.wikipedia.org/wiki/Boxing_at_the_1994_Commonwealth_Games,ok,21,47
+boxing,1998,https://en.wikipedia.org/wiki/Boxing_at_the_1998_Commonwealth_Games,ok,21,48
+boxing,2002,https://en.wikipedia.org/wiki/Boxing_at_the_2002_Commonwealth_Games,ok,18,48
+boxing,2006,https://en.wikipedia.org/wiki/Boxing_at_the_2006_Commonwealth_Games,ok,19,44
+boxing,2010,https://en.wikipedia.org/wiki/Boxing_at_the_2010_Commonwealth_Games,ok,15,40
+boxing,2014,https://en.wikipedia.org/wiki/Boxing_at_the_2014_Commonwealth_Games,ok,19,52
+boxing,2018,https://en.wikipedia.org/wiki/Boxing_at_the_2018_Commonwealth_Games,ok,18,64
+boxing,2022,https://en.wikipedia.org/wiki/Boxing_at_the_2022_Commonwealth_Games,ok,19,64
+judo,1930,https://en.wikipedia.org/wiki/Judo_at_the_1930_British_Empire_Games,404,0,0
+judo,1934,https://en.wikipedia.org/wiki/Judo_at_the_1934_British_Empire_Games,404,0,0
+judo,1938,https://en.wikipedia.org/wiki/Judo_at_the_1938_British_Empire_Games,404,0,0
+judo,1950,https://en.wikipedia.org/wiki/Judo_at_the_1950_British_Empire_Games,404,0,0
+judo,1954,https://en.wikipedia.org/wiki/Judo_at_the_1954_British_Empire_and_Commonwealth_Games,404,0,0
+judo,1958,https://en.wikipedia.org/wiki/Judo_at_the_1958_British_Empire_and_Commonwealth_Games,404,0,0
+judo,1962,https://en.wikipedia.org/wiki/Judo_at_the_1962_British_Empire_and_Commonwealth_Games,404,0,0
+judo,1966,https://en.wikipedia.org/wiki/Judo_at_the_1966_British_Empire_and_Commonwealth_Games,404,0,0
+judo,1970,https://en.wikipedia.org/wiki/Judo_at_the_1970_British_Commonwealth_Games,404,0,0
+judo,1974,https://en.wikipedia.org/wiki/Judo_at_the_1974_British_Commonwealth_Games,404,0,0
+judo,1978,https://en.wikipedia.org/wiki/Judo_at_the_1978_Commonwealth_Games,404,0,0
+judo,1982,https://en.wikipedia.org/wiki/Judo_at_the_1982_Commonwealth_Games,404,0,0
+judo,1986,https://en.wikipedia.org/wiki/Judo_at_the_1986_Commonwealth_Games,ok,8,56
+judo,1990,https://en.wikipedia.org/wiki/Judo_at_the_1990_Commonwealth_Games,ok,11,63
+judo,1994,https://en.wikipedia.org/wiki/Judo_at_the_1994_Commonwealth_Games,404,0,0
+judo,1998,https://en.wikipedia.org/wiki/Judo_at_the_1998_Commonwealth_Games,404,0,0
+judo,2002,https://en.wikipedia.org/wiki/Judo_at_the_2002_Commonwealth_Games,ok,13,56
+judo,2006,https://en.wikipedia.org/wiki/Judo_at_the_2006_Commonwealth_Games,404,0,0
+judo,2010,https://en.wikipedia.org/wiki/Judo_at_the_2010_Commonwealth_Games,404,0,0
+judo,2014,https://en.wikipedia.org/wiki/Judo_at_the_2014_Commonwealth_Games,ok,15,56
+judo,2018,https://en.wikipedia.org/wiki/Judo_at_the_2018_Commonwealth_Games,404,0,0
+judo,2022,https://en.wikipedia.org/wiki/Judo_at_the_2022_Commonwealth_Games,ok,16,56
+track cycling,1930,https://en.wikipedia.org/wiki/Cycling_at_the_1930_British_Empire_Games,404,0,0
+track cycling,1934,https://en.wikipedia.org/wiki/Cycling_at_the_1934_British_Empire_Games,ok,4,9
+track cycling,1938,https://en.wikipedia.org/wiki/Cycling_at_the_1938_British_Empire_Games,ok,4,9
+track cycling,1950,https://en.wikipedia.org/wiki/Cycling_at_the_1950_British_Empire_Games,ok,3,12
+track cycling,1954,https://en.wikipedia.org/wiki/Cycling_at_the_1954_British_Empire_and_Commonwealth_Games,ok,4,10
+track cycling,1958,https://en.wikipedia.org/wiki/Cycling_at_the_1958_British_Empire_and_Commonwealth_Games,ok,4,12
+track cycling,1962,https://en.wikipedia.org/wiki/Cycling_at_the_1962_British_Empire_and_Commonwealth_Games,ok,3,12
+track cycling,1966,https://en.wikipedia.org/wiki/Cycling_at_the_1966_British_Empire_and_Commonwealth_Games,ok,3,12
+track cycling,1970,https://en.wikipedia.org/wiki/Cycling_at_the_1970_British_Commonwealth_Games,ok,7,15
+track cycling,1974,https://en.wikipedia.org/wiki/Cycling_at_the_1974_British_Commonwealth_Games,ok,5,18
+track cycling,1978,https://en.wikipedia.org/wiki/Cycling_at_the_1978_Commonwealth_Games,ok,5,18
+track cycling,1982,https://en.wikipedia.org/wiki/Cycling_at_the_1982_Commonwealth_Games,ok,4,15
+track cycling,1986,https://en.wikipedia.org/wiki/Cycling_at_the_1986_Commonwealth_Games,ok,5,12
+track cycling,1990,https://en.wikipedia.org/wiki/Cycling_at_the_1990_Commonwealth_Games,ok,5,21
+track cycling,1994,https://en.wikipedia.org/wiki/Cycling_at_the_1994_Commonwealth_Games,ok,3,3
+track cycling,1998,https://en.wikipedia.org/wiki/Cycling_at_the_1998_Commonwealth_Games,ok,5,27
+track cycling,2002,https://en.wikipedia.org/wiki/Cycling_at_the_2002_Commonwealth_Games,ok,6,33
+track cycling,2006,https://en.wikipedia.org/wiki/Cycling_at_the_2006_Commonwealth_Games,ok,7,36
+track cycling,2010,https://en.wikipedia.org/wiki/Cycling_at_the_2010_Commonwealth_Games,ok,9,42
+track cycling,2014,https://en.wikipedia.org/wiki/Cycling_at_the_2014_Commonwealth_Games,ok,8,39
+track cycling,2018,https://en.wikipedia.org/wiki/Cycling_at_the_2018_Commonwealth_Games,ok,6,48
+track cycling,2022,https://en.wikipedia.org/wiki/Cycling_at_the_2022_Commonwealth_Games,ok,8,48
+netball,1930,https://en.wikipedia.org/wiki/Netball_at_the_1930_British_Empire_Games,404,0,0
+netball,1934,https://en.wikipedia.org/wiki/Netball_at_the_1934_British_Empire_Games,404,0,0
+netball,1938,https://en.wikipedia.org/wiki/Netball_at_the_1938_British_Empire_Games,404,0,0
+netball,1950,https://en.wikipedia.org/wiki/Netball_at_the_1950_British_Empire_Games,404,0,0
+netball,1954,https://en.wikipedia.org/wiki/Netball_at_the_1954_British_Empire_and_Commonwealth_Games,404,0,0
+netball,1958,https://en.wikipedia.org/wiki/Netball_at_the_1958_British_Empire_and_Commonwealth_Games,404,0,0
+netball,1962,https://en.wikipedia.org/wiki/Netball_at_the_1962_British_Empire_and_Commonwealth_Games,404,0,0
+netball,1966,https://en.wikipedia.org/wiki/Netball_at_the_1966_British_Empire_and_Commonwealth_Games,404,0,0
+netball,1970,https://en.wikipedia.org/wiki/Netball_at_the_1970_British_Commonwealth_Games,404,0,0
+netball,1974,https://en.wikipedia.org/wiki/Netball_at_the_1974_British_Commonwealth_Games,404,0,0
+netball,1978,https://en.wikipedia.org/wiki/Netball_at_the_1978_Commonwealth_Games,404,0,0
+netball,1982,https://en.wikipedia.org/wiki/Netball_at_the_1982_Commonwealth_Games,404,0,0
+netball,1986,https://en.wikipedia.org/wiki/Netball_at_the_1986_Commonwealth_Games,404,0,0
+netball,1990,https://en.wikipedia.org/wiki/Netball_at_the_1990_Commonwealth_Games,parse_failed,0,0
+netball,1994,https://en.wikipedia.org/wiki/Netball_at_the_1994_Commonwealth_Games,404,0,0
+netball,1998,https://en.wikipedia.org/wiki/Netball_at_the_1998_Commonwealth_Games,ok,3,3
+netball,2002,https://en.wikipedia.org/wiki/Netball_at_the_2002_Commonwealth_Games,ok,3,3
+netball,2006,https://en.wikipedia.org/wiki/Netball_at_the_2006_Commonwealth_Games,ok,3,3
+netball,2010,https://en.wikipedia.org/wiki/Netball_at_the_2010_Commonwealth_Games,ok,3,3
+netball,2014,https://en.wikipedia.org/wiki/Netball_at_the_2014_Commonwealth_Games,ok,3,3
+netball,2018,https://en.wikipedia.org/wiki/Netball_at_the_2018_Commonwealth_Games,ok,3,3
+netball,2022,https://en.wikipedia.org/wiki/Netball_at_the_2022_Commonwealth_Games,ok,3,3
+weightlifting,1930,https://en.wikipedia.org/wiki/Weightlifting_at_the_1930_British_Empire_Games,404,0,0
+weightlifting,1934,https://en.wikipedia.org/wiki/Weightlifting_at_the_1934_British_Empire_Games,404,0,0
+weightlifting,1938,https://en.wikipedia.org/wiki/Weightlifting_at_the_1938_British_Empire_Games,404,0,0
+weightlifting,1950,https://en.wikipedia.org/wiki/Weightlifting_at_the_1950_British_Empire_Games,ok,6,17
+weightlifting,1954,https://en.wikipedia.org/wiki/Weightlifting_at_the_1954_British_Empire_and_Commonwealth_Games,ok,13,21
+weightlifting,1958,https://en.wikipedia.org/wiki/Weightlifting_at_the_1958_British_Empire_and_Commonwealth_Games,ok,17,21
+weightlifting,1962,https://en.wikipedia.org/wiki/Weightlifting_at_the_1962_British_Empire_and_Commonwealth_Games,ok,9,21
+weightlifting,1966,https://en.wikipedia.org/wiki/Weightlifting_at_the_1966_British_Empire_and_Commonwealth_Games,ok,9,21
+weightlifting,1970,https://en.wikipedia.org/wiki/Weightlifting_at_the_1970_British_Commonwealth_Games,ok,11,27
+weightlifting,1974,https://en.wikipedia.org/wiki/Weightlifting_at_the_1974_British_Commonwealth_Games,ok,9,27
+weightlifting,1978,https://en.wikipedia.org/wiki/Weightlifting_at_the_1978_Commonwealth_Games,ok,7,30
+weightlifting,1982,https://en.wikipedia.org/wiki/Weightlifting_at_the_1982_Commonwealth_Games,ok,7,30
+weightlifting,1986,https://en.wikipedia.org/wiki/Weightlifting_at_the_1986_Commonwealth_Games,ok,7,30
+weightlifting,1990,https://en.wikipedia.org/wiki/Weightlifting_at_the_1990_Commonwealth_Games,ok,8,90
+weightlifting,1994,https://en.wikipedia.org/wiki/Weightlifting_at_the_1994_Commonwealth_Games,ok,9,90
+weightlifting,1998,https://en.wikipedia.org/wiki/Weightlifting_at_the_1998_Commonwealth_Games,ok,9,72
+weightlifting,2002,https://en.wikipedia.org/wiki/Weightlifting_at_the_2002_Commonwealth_Games,ok,13,138
+weightlifting,2006,https://en.wikipedia.org/wiki/Weightlifting_at_the_2006_Commonwealth_Games,ok,17,48
+weightlifting,2010,https://en.wikipedia.org/wiki/Weightlifting_at_the_2010_Commonwealth_Games,ok,14,51
+weightlifting,2014,https://en.wikipedia.org/wiki/Weightlifting_at_the_2014_Commonwealth_Games,ok,17,53
+weightlifting,2018,https://en.wikipedia.org/wiki/Weightlifting_at_the_2018_Commonwealth_Games,ok,17,48
+weightlifting,2022,https://en.wikipedia.org/wiki/Weightlifting_at_the_2022_Commonwealth_Games,ok,15,48
+lawn bowls,1930,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_1930_British_Empire_Games,ok,5,9
+lawn bowls,1934,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_1934_British_Empire_Games,ok,6,9
+lawn bowls,1938,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_1938_British_Empire_Games,ok,3,9
+lawn bowls,1950,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_1950_British_Empire_Games,ok,4,9
+lawn bowls,1954,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_1954_British_Empire_and_Commonwealth_Games,ok,11,9
+lawn bowls,1958,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_1958_British_Empire_and_Commonwealth_Games,ok,14,9
+lawn bowls,1962,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_1962_British_Empire_and_Commonwealth_Games,ok,4,9
+lawn bowls,1966,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_1966_British_Empire_and_Commonwealth_Games,404,0,0
+lawn bowls,1970,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_1970_British_Commonwealth_Games,ok,6,9
+lawn bowls,1974,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_1974_British_Commonwealth_Games,ok,4,9
+lawn bowls,1978,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_1978_Commonwealth_Games,ok,6,9
+lawn bowls,1982,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_1982_Commonwealth_Games,ok,7,12
+lawn bowls,1986,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_1986_Commonwealth_Games,ok,9,18
+lawn bowls,1990,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_1990_Commonwealth_Games,ok,8,18
+lawn bowls,1994,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_1994_Commonwealth_Games,ok,10,32
+lawn bowls,1998,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_1998_Commonwealth_Games,ok,10,24
+lawn bowls,2002,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_2002_Commonwealth_Games,ok,10,32
+lawn bowls,2006,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_2006_Commonwealth_Games,ok,9,18
+lawn bowls,2010,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_2010_Commonwealth_Games,ok,7,18
+lawn bowls,2014,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_2014_Commonwealth_Games,ok,9,30
+lawn bowls,2018,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_2018_Commonwealth_Games,ok,11,30
+lawn bowls,2022,https://en.wikipedia.org/wiki/Lawn_bowls_at_the_2022_Commonwealth_Games,ok,10,33

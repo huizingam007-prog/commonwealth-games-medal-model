@@ -1,0 +1,1365 @@
+country,year,medals
+Australia,1930,7
+Australia,1934,12
+Australia,1938,56
+Australia,1950,61
+Australia,1954,36
+Australia,1958,53
+Australia,1962,91
+Australia,1966,64
+Australia,1970,74
+Australia,1974,69
+Australia,1978,75
+Australia,1982,80
+Australia,1986,83
+Australia,1990,136
+Australia,1994,112
+Australia,1998,140
+Australia,2002,144
+Australia,2006,151
+Australia,2010,117
+Australia,2014,103
+Australia,2018,152
+Australia,2022,139
+Bahamas,1930,
+Bahamas,1934,
+Bahamas,1938,
+Bahamas,1950,
+Bahamas,1954,0
+Bahamas,1958,2
+Bahamas,1962,1
+Bahamas,1966,1
+Bahamas,1970,0
+Bahamas,1974,
+Bahamas,1978,1
+Bahamas,1982,6
+Bahamas,1986,
+Bahamas,1990,2
+Bahamas,1994,0
+Bahamas,1998,2
+Bahamas,2002,8
+Bahamas,2006,2
+Bahamas,2010,5
+Bahamas,2014,3
+Bahamas,2018,4
+Bahamas,2022,2
+Barbados,1930,
+Barbados,1934,
+Barbados,1938,
+Barbados,1950,
+Barbados,1954,1
+Barbados,1958,2
+Barbados,1962,1
+Barbados,1966,1
+Barbados,1970,1
+Barbados,1974,0
+Barbados,1978,0
+Barbados,1982,0
+Barbados,1986,
+Barbados,1990,0
+Barbados,1994,0
+Barbados,1998,3
+Barbados,2002,1
+Barbados,2006,1
+Barbados,2010,0
+Barbados,2014,1
+Barbados,2018,0
+Barbados,2022,3
+Bermuda,1930,0
+Bermuda,1934,0
+Bermuda,1938,0
+Bermuda,1950,
+Bermuda,1954,0
+Bermuda,1958,
+Bermuda,1962,
+Bermuda,1966,1
+Bermuda,1970,0
+Bermuda,1974,0
+Bermuda,1978,0
+Bermuda,1982,1
+Bermuda,1986,0
+Bermuda,1990,1
+Bermuda,1994,1
+Bermuda,1998,0
+Bermuda,2002,0
+Bermuda,2006,0
+Bermuda,2010,0
+Bermuda,2014,0
+Bermuda,2018,0
+Bermuda,2022,1
+Botswana,1930,
+Botswana,1934,
+Botswana,1938,
+Botswana,1950,
+Botswana,1954,
+Botswana,1958,
+Botswana,1962,
+Botswana,1966,
+Botswana,1970,
+Botswana,1974,0
+Botswana,1978,
+Botswana,1982,0
+Botswana,1986,1
+Botswana,1990,0
+Botswana,1994,1
+Botswana,1998,0
+Botswana,2002,3
+Botswana,2006,2
+Botswana,2010,4
+Botswana,2014,1
+Botswana,2018,5
+Botswana,2022,2
+British Virgin Islands,1930,
+British Virgin Islands,1934,
+British Virgin Islands,1938,
+British Virgin Islands,1950,
+British Virgin Islands,1954,
+British Virgin Islands,1958,
+British Virgin Islands,1962,
+British Virgin Islands,1966,
+British Virgin Islands,1970,
+British Virgin Islands,1974,
+British Virgin Islands,1978,
+British Virgin Islands,1982,
+British Virgin Islands,1986,
+British Virgin Islands,1990,0
+British Virgin Islands,1994,0
+British Virgin Islands,1998,0
+British Virgin Islands,2002,0
+British Virgin Islands,2006,0
+British Virgin Islands,2010,0
+British Virgin Islands,2014,0
+British Virgin Islands,2018,1
+British Virgin Islands,2022,1
+Cameroon,1930,
+Cameroon,1934,
+Cameroon,1938,
+Cameroon,1950,
+Cameroon,1954,
+Cameroon,1958,
+Cameroon,1962,
+Cameroon,1966,
+Cameroon,1970,
+Cameroon,1974,
+Cameroon,1978,
+Cameroon,1982,
+Cameroon,1986,
+Cameroon,1990,
+Cameroon,1994,
+Cameroon,1998,6
+Cameroon,2002,12
+Cameroon,2006,3
+Cameroon,2010,4
+Cameroon,2014,3
+Cameroon,2018,3
+Cameroon,2022,2
+Canada,1930,43
+Canada,1934,44
+Canada,1938,39
+Canada,1950,21
+Canada,1954,32
+Canada,1958,21
+Canada,1962,21
+Canada,1966,44
+Canada,1970,45
+Canada,1974,42
+Canada,1978,80
+Canada,1982,54
+Canada,1986,81
+Canada,1990,75
+Canada,1994,55
+Canada,1998,57
+Canada,2002,78
+Canada,2006,53
+Canada,2010,43
+Canada,2014,49
+Canada,2018,58
+Canada,2022,64
+Cayman Islands,1930,
+Cayman Islands,1934,
+Cayman Islands,1938,
+Cayman Islands,1950,
+Cayman Islands,1954,
+Cayman Islands,1958,
+Cayman Islands,1962,
+Cayman Islands,1966,
+Cayman Islands,1970,
+Cayman Islands,1974,
+Cayman Islands,1978,0
+Cayman Islands,1982,0
+Cayman Islands,1986,0
+Cayman Islands,1990,0
+Cayman Islands,1994,0
+Cayman Islands,1998,0
+Cayman Islands,2002,1
+Cayman Islands,2006,0
+Cayman Islands,2010,1
+Cayman Islands,2014,0
+Cayman Islands,2018,0
+Cayman Islands,2022,0
+Cook Islands,1930,
+Cook Islands,1934,
+Cook Islands,1938,
+Cook Islands,1950,
+Cook Islands,1954,
+Cook Islands,1958,
+Cook Islands,1962,
+Cook Islands,1966,
+Cook Islands,1970,
+Cook Islands,1974,0
+Cook Islands,1978,0
+Cook Islands,1982,
+Cook Islands,1986,0
+Cook Islands,1990,0
+Cook Islands,1994,0
+Cook Islands,1998,0
+Cook Islands,2002,0
+Cook Islands,2006,0
+Cook Islands,2010,0
+Cook Islands,2014,0
+Cook Islands,2018,1
+Cook Islands,2022,0
+Cyprus,1930,
+Cyprus,1934,
+Cyprus,1938,
+Cyprus,1950,
+Cyprus,1954,
+Cyprus,1958,
+Cyprus,1962,
+Cyprus,1966,
+Cyprus,1970,
+Cyprus,1974,
+Cyprus,1978,0
+Cyprus,1982,0
+Cyprus,1986,
+Cyprus,1990,1
+Cyprus,1994,0
+Cyprus,1998,2
+Cyprus,2002,1
+Cyprus,2006,2
+Cyprus,2010,3
+Cyprus,2014,4
+Cyprus,2018,4
+Cyprus,2022,8
+Dominica,1930,
+Dominica,1934,
+Dominica,1938,
+Dominica,1950,
+Dominica,1954,
+Dominica,1958,0
+Dominica,1962,0
+Dominica,1966,
+Dominica,1970,0
+Dominica,1974,
+Dominica,1978,
+Dominica,1982,
+Dominica,1986,
+Dominica,1990,
+Dominica,1994,0
+Dominica,1998,0
+Dominica,2002,0
+Dominica,2006,0
+Dominica,2010,0
+Dominica,2014,0
+Dominica,2018,2
+Dominica,2022,1
+England,1930,50
+England,1934,67
+England,1938,34
+England,1950,34
+England,1954,47
+England,1958,58
+England,1962,59
+England,1966,57
+England,1970,56
+England,1974,60
+England,1978,69
+England,1982,73
+England,1986,116
+England,1990,95
+England,1994,80
+England,1998,95
+England,2002,118
+England,2006,68
+England,2010,87
+England,2014,111
+England,2018,83
+England,2022,126
+Eswatini,1930,
+Eswatini,1934,
+Eswatini,1938,
+Eswatini,1950,
+Eswatini,1954,
+Eswatini,1958,
+Eswatini,1962,
+Eswatini,1966,
+Eswatini,1970,0
+Eswatini,1974,1
+Eswatini,1978,0
+Eswatini,1982,1
+Eswatini,1986,1
+Eswatini,1990,0
+Eswatini,1994,0
+Eswatini,1998,0
+Eswatini,2002,0
+Eswatini,2006,1
+Eswatini,2010,0
+Eswatini,2014,0
+Eswatini,2018,0
+Eswatini,2022,0
+Fiji,1930,
+Fiji,1934,
+Fiji,1938,0
+Fiji,1950,5
+Fiji,1954,0
+Fiji,1958,0
+Fiji,1962,2
+Fiji,1966,0
+Fiji,1970,1
+Fiji,1974,0
+Fiji,1978,0
+Fiji,1982,1
+Fiji,1986,0
+Fiji,1990,
+Fiji,1994,
+Fiji,1998,0
+Fiji,2002,2
+Fiji,2006,0
+Fiji,2010,0
+Fiji,2014,1
+Fiji,2018,3
+Fiji,2022,2
+Gambia,1930,
+Gambia,1934,
+Gambia,1938,
+Gambia,1950,
+Gambia,1954,
+Gambia,1958,
+Gambia,1962,
+Gambia,1966,
+Gambia,1970,1
+Gambia,1974,0
+Gambia,1978,0
+Gambia,1982,0
+Gambia,1986,
+Gambia,1990,0
+Gambia,1994,0
+Gambia,1998,0
+Gambia,2002,0
+Gambia,2006,0
+Gambia,2010,0
+Gambia,2014,0
+Gambia,2018,0
+Gambia,2022,1
+Ghana,1930,
+Ghana,1934,
+Ghana,1938,
+Ghana,1950,
+Ghana,1954,0
+Ghana,1958,1
+Ghana,1962,9
+Ghana,1966,9
+Ghana,1970,7
+Ghana,1974,9
+Ghana,1978,3
+Ghana,1982,0
+Ghana,1986,
+Ghana,1990,2
+Ghana,1994,1
+Ghana,1998,5
+Ghana,2002,1
+Ghana,2006,3
+Ghana,2010,4
+Ghana,2014,2
+Ghana,2018,1
+Ghana,2022,5
+Grenada,1930,
+Grenada,1934,
+Grenada,1938,
+Grenada,1950,
+Grenada,1954,
+Grenada,1958,
+Grenada,1962,
+Grenada,1966,
+Grenada,1970,0
+Grenada,1974,0
+Grenada,1978,0
+Grenada,1982,0
+Grenada,1986,
+Grenada,1990,
+Grenada,1994,
+Grenada,1998,0
+Grenada,2002,0
+Grenada,2006,1
+Grenada,2010,0
+Grenada,2014,2
+Grenada,2018,2
+Grenada,2022,2
+Guernsey,1930,
+Guernsey,1934,
+Guernsey,1938,
+Guernsey,1950,
+Guernsey,1954,
+Guernsey,1958,
+Guernsey,1962,
+Guernsey,1966,
+Guernsey,1970,0
+Guernsey,1974,0
+Guernsey,1978,0
+Guernsey,1982,0
+Guernsey,1986,1
+Guernsey,1990,0
+Guernsey,1994,0
+Guernsey,1998,0
+Guernsey,2002,0
+Guernsey,2006,0
+Guernsey,2010,0
+Guernsey,2014,0
+Guernsey,2018,0
+Guernsey,2022,2
+Guyana,1930,1
+Guyana,1934,1
+Guyana,1938,1
+Guyana,1950,
+Guyana,1954,1
+Guyana,1958,1
+Guyana,1962,1
+Guyana,1966,1
+Guyana,1970,1
+Guyana,1974,
+Guyana,1978,3
+Guyana,1982,0
+Guyana,1986,
+Guyana,1990,1
+Guyana,1994,0
+Guyana,1998,0
+Guyana,2002,1
+Guyana,2006,0
+Guyana,2010,1
+Guyana,2014,0
+Guyana,2018,1
+Guyana,2022,0
+Hong Kong,1930,
+Hong Kong,1934,0
+Hong Kong,1938,
+Hong Kong,1950,
+Hong Kong,1954,1
+Hong Kong,1958,0
+Hong Kong,1962,0
+Hong Kong,1966,
+Hong Kong,1970,1
+Hong Kong,1974,0
+Hong Kong,1978,2
+Hong Kong,1982,0
+Hong Kong,1986,0
+Hong Kong,1990,2
+Hong Kong,1994,3
+Hong Kong,1998,
+Hong Kong,2002,0
+Hong Kong,2006,
+Hong Kong,2010,
+Hong Kong,2014,
+Hong Kong,2018,
+Hong Kong,2022,
+India,1930,
+India,1934,0
+India,1938,0
+India,1950,
+India,1954,0
+India,1958,1
+India,1962,
+India,1966,2
+India,1970,3
+India,1974,5
+India,1978,4
+India,1982,4
+India,1986,
+India,1990,27
+India,1994,12
+India,1998,14
+India,2002,34
+India,2006,17
+India,2010,30
+India,2014,27
+India,2018,21
+India,2022,30
+Ireland,1930,1
+Ireland,1934,0
+Ireland,1938,
+Ireland,1950,
+Ireland,1954,
+Ireland,1958,
+Ireland,1962,
+Ireland,1966,
+Ireland,1970,
+Ireland,1974,
+Ireland,1978,
+Ireland,1982,
+Ireland,1986,
+Ireland,1990,
+Ireland,1994,
+Ireland,1998,
+Ireland,2002,
+Ireland,2006,
+Ireland,2010,
+Ireland,2014,
+Ireland,2018,
+Ireland,2022,
+Isle of Man,1930,
+Isle of Man,1934,
+Isle of Man,1938,
+Isle of Man,1950,
+Isle of Man,1954,
+Isle of Man,1958,0
+Isle of Man,1962,0
+Isle of Man,1966,0
+Isle of Man,1970,1
+Isle of Man,1974,0
+Isle of Man,1978,0
+Isle of Man,1982,0
+Isle of Man,1986,1
+Isle of Man,1990,1
+Isle of Man,1994,0
+Isle of Man,1998,0
+Isle of Man,2002,0
+Isle of Man,2006,1
+Isle of Man,2010,1
+Isle of Man,2014,1
+Isle of Man,2018,0
+Isle of Man,2022,0
+Jamaica,1930,
+Jamaica,1934,2
+Jamaica,1938,
+Jamaica,1950,
+Jamaica,1954,1
+Jamaica,1958,7
+Jamaica,1962,5
+Jamaica,1966,11
+Jamaica,1970,7
+Jamaica,1974,3
+Jamaica,1978,7
+Jamaica,1982,4
+Jamaica,1986,
+Jamaica,1990,4
+Jamaica,1994,8
+Jamaica,1998,6
+Jamaica,2002,17
+Jamaica,2006,22
+Jamaica,2010,7
+Jamaica,2014,22
+Jamaica,2018,27
+Jamaica,2022,15
+Jersey,1930,
+Jersey,1934,
+Jersey,1938,
+Jersey,1950,
+Jersey,1954,
+Jersey,1958,0
+Jersey,1962,1
+Jersey,1966,0
+Jersey,1970,0
+Jersey,1974,0
+Jersey,1978,0
+Jersey,1982,0
+Jersey,1986,1
+Jersey,1990,0
+Jersey,1994,0
+Jersey,1998,0
+Jersey,2002,0
+Jersey,2006,0
+Jersey,2010,0
+Jersey,2014,0
+Jersey,2018,0
+Jersey,2022,0
+Kenya,1930,
+Kenya,1934,
+Kenya,1938,
+Kenya,1950,
+Kenya,1954,0
+Kenya,1958,2
+Kenya,1962,5
+Kenya,1966,8
+Kenya,1970,14
+Kenya,1974,18
+Kenya,1978,18
+Kenya,1982,10
+Kenya,1986,
+Kenya,1990,18
+Kenya,1994,19
+Kenya,1998,16
+Kenya,2002,16
+Kenya,2006,18
+Kenya,2010,33
+Kenya,2014,25
+Kenya,2018,16
+Kenya,2022,20
+Kiribati,1930,
+Kiribati,1934,
+Kiribati,1938,
+Kiribati,1950,
+Kiribati,1954,
+Kiribati,1958,
+Kiribati,1962,
+Kiribati,1966,
+Kiribati,1970,
+Kiribati,1974,
+Kiribati,1978,
+Kiribati,1982,
+Kiribati,1986,
+Kiribati,1990,
+Kiribati,1994,
+Kiribati,1998,0
+Kiribati,2002,0
+Kiribati,2006,0
+Kiribati,2010,0
+Kiribati,2014,1
+Kiribati,2018,0
+Kiribati,2022,0
+Lesotho,1930,
+Lesotho,1934,
+Lesotho,1938,
+Lesotho,1950,
+Lesotho,1954,
+Lesotho,1958,
+Lesotho,1962,
+Lesotho,1966,
+Lesotho,1970,
+Lesotho,1974,0
+Lesotho,1978,0
+Lesotho,1982,
+Lesotho,1986,0
+Lesotho,1990,0
+Lesotho,1994,0
+Lesotho,1998,1
+Lesotho,2002,1
+Lesotho,2006,1
+Lesotho,2010,0
+Lesotho,2014,0
+Lesotho,2018,0
+Lesotho,2022,0
+Malawi,1930,
+Malawi,1934,
+Malawi,1938,
+Malawi,1950,
+Malawi,1954,
+Malawi,1958,
+Malawi,1962,
+Malawi,1966,
+Malawi,1970,1
+Malawi,1974,0
+Malawi,1978,0
+Malawi,1982,0
+Malawi,1986,2
+Malawi,1990,0
+Malawi,1994,0
+Malawi,1998,0
+Malawi,2002,0
+Malawi,2006,0
+Malawi,2010,0
+Malawi,2014,0
+Malawi,2018,0
+Malawi,2022,0
+Malaysia,1930,
+Malaysia,1934,
+Malaysia,1938,
+Malaysia,1950,4
+Malaysia,1954,
+Malaysia,1958,2
+Malaysia,1962,0
+Malaysia,1966,0
+Malaysia,1970,0
+Malaysia,1974,0
+Malaysia,1978,0
+Malaysia,1982,0
+Malaysia,1986,
+Malaysia,1990,0
+Malaysia,1994,1
+Malaysia,1998,11
+Malaysia,2002,20
+Malaysia,2006,8
+Malaysia,2010,10
+Malaysia,2014,6
+Malaysia,2018,5
+Malaysia,2022,7
+Malta,1930,
+Malta,1934,
+Malta,1938,
+Malta,1950,
+Malta,1954,
+Malta,1958,0
+Malta,1962,0
+Malta,1966,
+Malta,1970,0
+Malta,1974,
+Malta,1978,
+Malta,1982,0
+Malta,1986,0
+Malta,1990,1
+Malta,1994,0
+Malta,1998,0
+Malta,2002,0
+Malta,2006,0
+Malta,2010,0
+Malta,2014,0
+Malta,2018,1
+Malta,2022,1
+Mauritius,1930,
+Mauritius,1934,
+Mauritius,1938,
+Mauritius,1950,
+Mauritius,1954,
+Mauritius,1958,0
+Mauritius,1962,0
+Mauritius,1966,0
+Mauritius,1970,0
+Mauritius,1974,0
+Mauritius,1978,0
+Mauritius,1982,0
+Mauritius,1986,
+Mauritius,1990,0
+Mauritius,1994,0
+Mauritius,1998,4
+Mauritius,2002,1
+Mauritius,2006,3
+Mauritius,2010,2
+Mauritius,2014,2
+Mauritius,2018,1
+Mauritius,2022,5
+Mozambique,1930,
+Mozambique,1934,
+Mozambique,1938,
+Mozambique,1950,
+Mozambique,1954,
+Mozambique,1958,
+Mozambique,1962,
+Mozambique,1966,
+Mozambique,1970,
+Mozambique,1974,
+Mozambique,1978,
+Mozambique,1982,
+Mozambique,1986,
+Mozambique,1990,
+Mozambique,1994,
+Mozambique,1998,2
+Mozambique,2002,1
+Mozambique,2006,1
+Mozambique,2010,0
+Mozambique,2014,2
+Mozambique,2018,0
+Mozambique,2022,3
+Namibia,1930,
+Namibia,1934,
+Namibia,1938,
+Namibia,1950,
+Namibia,1954,
+Namibia,1958,
+Namibia,1962,
+Namibia,1966,
+Namibia,1970,
+Namibia,1974,
+Namibia,1978,
+Namibia,1982,
+Namibia,1986,
+Namibia,1990,
+Namibia,1994,2
+Namibia,1998,3
+Namibia,2002,4
+Namibia,2006,1
+Namibia,2010,2
+Namibia,2014,3
+Namibia,2018,2
+Namibia,2022,3
+Nauru,1930,
+Nauru,1934,
+Nauru,1938,
+Nauru,1950,
+Nauru,1954,
+Nauru,1958,
+Nauru,1962,
+Nauru,1966,
+Nauru,1970,
+Nauru,1974,
+Nauru,1978,
+Nauru,1982,
+Nauru,1986,
+Nauru,1990,3
+Nauru,1994,3
+Nauru,1998,3
+Nauru,2002,15
+Nauru,2006,2
+Nauru,2010,2
+Nauru,2014,1
+Nauru,2018,1
+Nauru,2022,1
+New Zealand,1930,6
+New Zealand,1934,3
+New Zealand,1938,16
+New Zealand,1950,40
+New Zealand,1954,13
+New Zealand,1958,16
+New Zealand,1962,21
+New Zealand,1966,19
+New Zealand,1970,11
+New Zealand,1974,30
+New Zealand,1978,16
+New Zealand,1982,15
+New Zealand,1986,19
+New Zealand,1990,38
+New Zealand,1994,21
+New Zealand,1998,18
+New Zealand,2002,25
+New Zealand,2006,15
+New Zealand,2010,27
+New Zealand,2014,35
+New Zealand,2018,29
+New Zealand,2022,37
+Nigeria,1930,
+Nigeria,1934,
+Nigeria,1938,
+Nigeria,1950,1
+Nigeria,1954,7
+Nigeria,1958,2
+Nigeria,1962,
+Nigeria,1966,10
+Nigeria,1970,2
+Nigeria,1974,10
+Nigeria,1978,
+Nigeria,1982,12
+Nigeria,1986,
+Nigeria,1990,25
+Nigeria,1994,33
+Nigeria,1998,
+Nigeria,2002,13
+Nigeria,2006,13
+Nigeria,2010,20
+Nigeria,2014,19
+Nigeria,2018,7
+Nigeria,2022,19
+Niue,1930,
+Niue,1934,
+Niue,1938,
+Niue,1950,
+Niue,1954,
+Niue,1958,
+Niue,1962,
+Niue,1966,
+Niue,1970,
+Niue,1974,
+Niue,1978,
+Niue,1982,
+Niue,1986,
+Niue,1990,
+Niue,1994,
+Niue,1998,
+Niue,2002,0
+Niue,2006,0
+Niue,2010,0
+Niue,2014,0
+Niue,2018,0
+Niue,2022,1
+Norfolk Island,1930,
+Norfolk Island,1934,
+Norfolk Island,1938,
+Norfolk Island,1950,
+Norfolk Island,1954,
+Norfolk Island,1958,
+Norfolk Island,1962,
+Norfolk Island,1966,
+Norfolk Island,1970,
+Norfolk Island,1974,
+Norfolk Island,1978,
+Norfolk Island,1982,
+Norfolk Island,1986,0
+Norfolk Island,1990,0
+Norfolk Island,1994,1
+Norfolk Island,1998,0
+Norfolk Island,2002,0
+Norfolk Island,2006,0
+Norfolk Island,2010,0
+Norfolk Island,2014,0
+Norfolk Island,2018,1
+Norfolk Island,2022,0
+Northern Ireland,1930,
+Northern Ireland,1934,3
+Northern Ireland,1938,0
+Northern Ireland,1950,
+Northern Ireland,1954,3
+Northern Ireland,1958,5
+Northern Ireland,1962,1
+Northern Ireland,1966,6
+Northern Ireland,1970,9
+Northern Ireland,1974,6
+Northern Ireland,1978,4
+Northern Ireland,1982,4
+Northern Ireland,1986,15
+Northern Ireland,1990,9
+Northern Ireland,1994,7
+Northern Ireland,1998,4
+Northern Ireland,2002,3
+Northern Ireland,2006,1
+Northern Ireland,2010,8
+Northern Ireland,2014,12
+Northern Ireland,2018,10
+Northern Ireland,2022,17
+Pakistan,1930,
+Pakistan,1934,
+Pakistan,1938,
+Pakistan,1950,
+Pakistan,1954,3
+Pakistan,1958,4
+Pakistan,1962,1
+Pakistan,1966,3
+Pakistan,1970,2
+Pakistan,1974,
+Pakistan,1978,
+Pakistan,1982,
+Pakistan,1986,
+Pakistan,1990,0
+Pakistan,1994,1
+Pakistan,1998,1
+Pakistan,2002,4
+Pakistan,2006,3
+Pakistan,2010,2
+Pakistan,2014,2
+Pakistan,2018,2
+Pakistan,2022,3
+Papua New Guinea,1930,
+Papua New Guinea,1934,
+Papua New Guinea,1938,
+Papua New Guinea,1950,
+Papua New Guinea,1954,
+Papua New Guinea,1958,
+Papua New Guinea,1962,1
+Papua New Guinea,1966,0
+Papua New Guinea,1970,0
+Papua New Guinea,1974,0
+Papua New Guinea,1978,1
+Papua New Guinea,1982,0
+Papua New Guinea,1986,
+Papua New Guinea,1990,1
+Papua New Guinea,1994,1
+Papua New Guinea,1998,1
+Papua New Guinea,2002,0
+Papua New Guinea,2006,2
+Papua New Guinea,2010,1
+Papua New Guinea,2014,2
+Papua New Guinea,2018,3
+Papua New Guinea,2022,1
+Rhodesia and Nyasaland,1930,
+Rhodesia and Nyasaland,1934,
+Rhodesia and Nyasaland,1938,
+Rhodesia and Nyasaland,1950,
+Rhodesia and Nyasaland,1954,
+Rhodesia and Nyasaland,1958,1
+Rhodesia and Nyasaland,1962,7
+Rhodesia and Nyasaland,1966,
+Rhodesia and Nyasaland,1970,
+Rhodesia and Nyasaland,1974,
+Rhodesia and Nyasaland,1978,
+Rhodesia and Nyasaland,1982,
+Rhodesia and Nyasaland,1986,
+Rhodesia and Nyasaland,1990,
+Rhodesia and Nyasaland,1994,
+Rhodesia and Nyasaland,1998,
+Rhodesia and Nyasaland,2002,
+Rhodesia and Nyasaland,2006,
+Rhodesia and Nyasaland,2010,
+Rhodesia and Nyasaland,2014,
+Rhodesia and Nyasaland,2018,
+Rhodesia and Nyasaland,2022,
+Saint Kitts and Nevis,1930,
+Saint Kitts and Nevis,1934,
+Saint Kitts and Nevis,1938,
+Saint Kitts and Nevis,1950,
+Saint Kitts and Nevis,1954,
+Saint Kitts and Nevis,1958,
+Saint Kitts and Nevis,1962,
+Saint Kitts and Nevis,1966,
+Saint Kitts and Nevis,1970,
+Saint Kitts and Nevis,1974,
+Saint Kitts and Nevis,1978,
+Saint Kitts and Nevis,1982,
+Saint Kitts and Nevis,1986,
+Saint Kitts and Nevis,1990,0
+Saint Kitts and Nevis,1994,0
+Saint Kitts and Nevis,1998,0
+Saint Kitts and Nevis,2002,1
+Saint Kitts and Nevis,2006,0
+Saint Kitts and Nevis,2010,0
+Saint Kitts and Nevis,2014,0
+Saint Kitts and Nevis,2018,0
+Saint Kitts and Nevis,2022,0
+Saint Lucia,1930,
+Saint Lucia,1934,
+Saint Lucia,1938,
+Saint Lucia,1950,
+Saint Lucia,1954,
+Saint Lucia,1958,
+Saint Lucia,1962,0
+Saint Lucia,1966,
+Saint Lucia,1970,0
+Saint Lucia,1974,
+Saint Lucia,1978,0
+Saint Lucia,1982,
+Saint Lucia,1986,
+Saint Lucia,1990,
+Saint Lucia,1994,0
+Saint Lucia,1998,0
+Saint Lucia,2002,1
+Saint Lucia,2006,0
+Saint Lucia,2010,1
+Saint Lucia,2014,1
+Saint Lucia,2018,1
+Saint Lucia,2022,1
+Saint Vincent and the Grenadines,1930,
+Saint Vincent and the Grenadines,1934,
+Saint Vincent and the Grenadines,1938,
+Saint Vincent and the Grenadines,1950,
+Saint Vincent and the Grenadines,1954,
+Saint Vincent and the Grenadines,1958,0
+Saint Vincent and the Grenadines,1962,
+Saint Vincent and the Grenadines,1966,0
+Saint Vincent and the Grenadines,1970,1
+Saint Vincent and the Grenadines,1974,1
+Saint Vincent and the Grenadines,1978,0
+Saint Vincent and the Grenadines,1982,
+Saint Vincent and the Grenadines,1986,
+Saint Vincent and the Grenadines,1990,
+Saint Vincent and the Grenadines,1994,0
+Saint Vincent and the Grenadines,1998,0
+Saint Vincent and the Grenadines,2002,0
+Saint Vincent and the Grenadines,2006,0
+Saint Vincent and the Grenadines,2010,1
+Saint Vincent and the Grenadines,2014,0
+Saint Vincent and the Grenadines,2018,0
+Saint Vincent and the Grenadines,2022,0
+Samoa,1930,
+Samoa,1934,
+Samoa,1938,
+Samoa,1950,
+Samoa,1954,
+Samoa,1958,
+Samoa,1962,
+Samoa,1966,
+Samoa,1970,
+Samoa,1974,2
+Samoa,1978,3
+Samoa,1982,0
+Samoa,1986,0
+Samoa,1990,2
+Samoa,1994,1
+Samoa,1998,0
+Samoa,2002,3
+Samoa,2006,1
+Samoa,2010,4
+Samoa,2014,3
+Samoa,2018,5
+Samoa,2022,5
+Scotland,1930,10
+Scotland,1934,22
+Scotland,1938,4
+Scotland,1950,10
+Scotland,1954,13
+Scotland,1958,11
+Scotland,1962,12
+Scotland,1966,5
+Scotland,1970,19
+Scotland,1974,15
+Scotland,1978,11
+Scotland,1982,18
+Scotland,1986,31
+Scotland,1990,20
+Scotland,1994,10
+Scotland,1998,6
+Scotland,2002,26
+Scotland,2006,25
+Scotland,2010,13
+Scotland,2014,41
+Scotland,2018,32
+Scotland,2022,40
+Seychelles,1930,
+Seychelles,1934,
+Seychelles,1938,
+Seychelles,1950,
+Seychelles,1954,
+Seychelles,1958,
+Seychelles,1962,
+Seychelles,1966,
+Seychelles,1970,
+Seychelles,1974,
+Seychelles,1978,
+Seychelles,1982,
+Seychelles,1986,
+Seychelles,1990,0
+Seychelles,1994,1
+Seychelles,1998,2
+Seychelles,2002,0
+Seychelles,2006,2
+Seychelles,2010,1
+Seychelles,2014,0
+Seychelles,2018,1
+Seychelles,2022,0
+Singapore,1930,
+Singapore,1934,
+Singapore,1938,
+Singapore,1950,
+Singapore,1954,
+Singapore,1958,2
+Singapore,1962,2
+Singapore,1966,0
+Singapore,1970,2
+Singapore,1974,1
+Singapore,1978,0
+Singapore,1982,1
+Singapore,1986,1
+Singapore,1990,0
+Singapore,1994,0
+Singapore,1998,0
+Singapore,2002,0
+Singapore,2006,0
+Singapore,2010,2
+Singapore,2014,2
+Singapore,2018,1
+Singapore,2022,2
+Solomon Islands,1930,
+Solomon Islands,1934,
+Solomon Islands,1938,
+Solomon Islands,1950,
+Solomon Islands,1954,
+Solomon Islands,1958,
+Solomon Islands,1962,
+Solomon Islands,1966,
+Solomon Islands,1970,
+Solomon Islands,1974,
+Solomon Islands,1978,
+Solomon Islands,1982,0
+Solomon Islands,1986,
+Solomon Islands,1990,0
+Solomon Islands,1994,0
+Solomon Islands,1998,0
+Solomon Islands,2002,0
+Solomon Islands,2006,0
+Solomon Islands,2010,0
+Solomon Islands,2014,0
+Solomon Islands,2018,1
+Solomon Islands,2022,0
+South Africa,1930,17
+South Africa,1934,21
+South Africa,1938,21
+South Africa,1950,16
+South Africa,1954,28
+South Africa,1958,23
+South Africa,1962,
+South Africa,1966,
+South Africa,1970,
+South Africa,1974,
+South Africa,1978,
+South Africa,1982,
+South Africa,1986,
+South Africa,1990,
+South Africa,1994,10
+South Africa,1998,23
+South Africa,2002,32
+South Africa,2006,32
+South Africa,2010,25
+South Africa,2014,33
+South Africa,2018,32
+South Africa,2022,23
+Sri Lanka,1930,
+Sri Lanka,1934,
+Sri Lanka,1938,1
+Sri Lanka,1950,4
+Sri Lanka,1954,
+Sri Lanka,1958,0
+Sri Lanka,1962,0
+Sri Lanka,1966,0
+Sri Lanka,1970,0
+Sri Lanka,1974,
+Sri Lanka,1978,0
+Sri Lanka,1982,0
+Sri Lanka,1986,
+Sri Lanka,1990,0
+Sri Lanka,1994,0
+Sri Lanka,1998,2
+Sri Lanka,2002,0
+Sri Lanka,2006,1
+Sri Lanka,2010,2
+Sri Lanka,2014,1
+Sri Lanka,2018,6
+Sri Lanka,2022,3
+Tanzania,1930,
+Tanzania,1934,
+Tanzania,1938,
+Tanzania,1950,
+Tanzania,1954,
+Tanzania,1958,
+Tanzania,1962,
+Tanzania,1966,0
+Tanzania,1970,1
+Tanzania,1974,2
+Tanzania,1978,2
+Tanzania,1982,5
+Tanzania,1986,
+Tanzania,1990,3
+Tanzania,1994,1
+Tanzania,1998,3
+Tanzania,2002,2
+Tanzania,2006,2
+Tanzania,2010,0
+Tanzania,2014,0
+Tanzania,2018,0
+Tanzania,2022,3
+Tonga,1930,
+Tonga,1934,
+Tonga,1938,
+Tonga,1950,
+Tonga,1954,
+Tonga,1958,
+Tonga,1962,
+Tonga,1966,
+Tonga,1970,
+Tonga,1974,0
+Tonga,1978,
+Tonga,1982,0
+Tonga,1986,
+Tonga,1990,0
+Tonga,1994,1
+Tonga,1998,0
+Tonga,2002,0
+Tonga,2006,0
+Tonga,2010,2
+Tonga,2014,0
+Tonga,2018,0
+Tonga,2022,0
+Trinidad and Tobago,1930,
+Trinidad and Tobago,1934,0
+Trinidad and Tobago,1938,0
+Trinidad and Tobago,1950,
+Trinidad and Tobago,1954,4
+Trinidad and Tobago,1958,1
+Trinidad and Tobago,1962,2
+Trinidad and Tobago,1966,9
+Trinidad and Tobago,1970,7
+Trinidad and Tobago,1974,2
+Trinidad and Tobago,1978,3
+Trinidad and Tobago,1982,0
+Trinidad and Tobago,1986,
+Trinidad and Tobago,1990,0
+Trinidad and Tobago,1994,2
+Trinidad and Tobago,1998,3
+Trinidad and Tobago,2002,1
+Trinidad and Tobago,2006,2
+Trinidad and Tobago,2010,4
+Trinidad and Tobago,2014,8
+Trinidad and Tobago,2018,3
+Trinidad and Tobago,2022,6
+Uganda,1930,
+Uganda,1934,
+Uganda,1938,
+Uganda,1950,
+Uganda,1954,1
+Uganda,1958,1
+Uganda,1962,6
+Uganda,1966,3
+Uganda,1970,7
+Uganda,1974,9
+Uganda,1978,
+Uganda,1982,3
+Uganda,1986,
+Uganda,1990,4
+Uganda,1994,2
+Uganda,1998,1
+Uganda,2002,2
+Uganda,2006,3
+Uganda,2010,2
+Uganda,2014,5
+Uganda,2018,7
+Uganda,2022,5
+Vanuatu,1930,
+Vanuatu,1934,
+Vanuatu,1938,
+Vanuatu,1950,
+Vanuatu,1954,
+Vanuatu,1958,
+Vanuatu,1962,
+Vanuatu,1966,
+Vanuatu,1970,
+Vanuatu,1974,
+Vanuatu,1978,
+Vanuatu,1982,0
+Vanuatu,1986,0
+Vanuatu,1990,0
+Vanuatu,1994,0
+Vanuatu,1998,0
+Vanuatu,2002,0
+Vanuatu,2006,0
+Vanuatu,2010,0
+Vanuatu,2014,0
+Vanuatu,2018,1
+Vanuatu,2022,0
+Wales,1930,3
+Wales,1934,6
+Wales,1938,3
+Wales,1950,1
+Wales,1954,6
+Wales,1958,8
+Wales,1962,5
+Wales,1966,5
+Wales,1970,12
+Wales,1974,8
+Wales,1978,7
+Wales,1982,6
+Wales,1986,24
+Wales,1990,22
+Wales,1994,14
+Wales,1998,12
+Wales,2002,25
+Wales,2006,15
+Wales,2010,17
+Wales,2014,23
+Wales,2018,22
+Wales,2022,20
+Zambia,1930,
+Zambia,1934,
+Zambia,1938,
+Zambia,1950,
+Zambia,1954,6
+Zambia,1958,1
+Zambia,1962,
+Zambia,1966,
+Zambia,1970,4
+Zambia,1974,3
+Zambia,1978,4
+Zambia,1982,6
+Zambia,1986,
+Zambia,1990,3
+Zambia,1994,4
+Zambia,1998,1
+Zambia,2002,4
+Zambia,2006,0
+Zambia,2010,0
+Zambia,2014,2
+Zambia,2018,0
+Zambia,2022,3
+Zimbabwe,1930,
+Zimbabwe,1934,2
+Zimbabwe,1938,2
+Zimbabwe,1950,1
+Zimbabwe,1954,5
+Zimbabwe,1958,1
+Zimbabwe,1962,
+Zimbabwe,1966,
+Zimbabwe,1970,
+Zimbabwe,1974,
+Zimbabwe,1978,
+Zimbabwe,1982,1
+Zimbabwe,1986,
+Zimbabwe,1990,2
+Zimbabwe,1994,4
+Zimbabwe,1998,4
+Zimbabwe,2002,2
+Zimbabwe,2006,0
+Zimbabwe,2010,
+Zimbabwe,2014,
+Zimbabwe,2018,
+Zimbabwe,2022,

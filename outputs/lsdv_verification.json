@@ -1,0 +1,18 @@
+{
+  "seed": 20260719,
+  "n_windows": 376,
+  "n_countries": 32,
+  "df_resid": 342,
+  "design_cols": 34,
+  "design_rank": 34,
+  "full_column_rank": true,
+  "cond_XtX": 198.734532848973,
+  "gate_tol": 1e-09,
+  "max_abs_diff_coef": 7.216449660063518e-16,
+  "max_abs_diff_fixed_effects": 1.8388068845354155e-16,
+  "max_abs_diff_clustered_se": 2.498001805406602e-16,
+  "worst": 7.216449660063518e-16,
+  "gate_passed": true,
+  "within_lag1_se": 0.0637851935336133,
+  "within_host_se": 0.01000506049990801
+}
